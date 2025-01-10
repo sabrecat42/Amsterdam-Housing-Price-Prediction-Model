@@ -1,0 +1,2493 @@
+Year,Geography,Code,Name,SES high (%)
+2023,buurten,AA01,Planciusbuurt-Noord,42
+2023,buurten,AA02,Westelijke eilanden,49
+2023,buurten,AA03,Westerdokseiland,57
+2023,buurten,AA04,Planciusbuurt-Zuid,30
+2023,buurten,AA05,Haarlemmerbuurt-West,44
+2023,buurten,AA06,Haarlemmerbuurt-Oost,51
+2023,buurten,AB01,Marnixbuurt-Noord,42
+2023,buurten,AB02,Driehoekbuurt,50
+2023,buurten,AB03,Anjeliersbuurt-Noord,50
+2023,buurten,AB04,Zaagpoortbuurt,36
+2023,buurten,AB05,Anjeliersbuurt-Zuid,47
+2023,buurten,AB06,Marnixbuurt-Midden,56
+2023,buurten,AB07,Bloemgrachtbuurt,53
+2023,buurten,AB08,Groenmarktkadebuurt,68
+2023,buurten,AB09,Marnixbuurt-Zuid,49
+2023,buurten,AB10,Elandsgrachtbuurt,47
+2023,buurten,AB11,Passeerdersgrachtbuurt,50
+2023,buurten,AC01,Langestraat e.o.,63
+2023,buurten,AC02,Leliegracht e.o.,55
+2023,buurten,AC03,Felix Meritisbuurt,60
+2023,buurten,AC04,Leidsegracht-Noord,57
+2023,buurten,AD02,Hemelrijk,44
+2023,buurten,AD03,Nieuwendijk-Noord,45
+2023,buurten,AD04,Spuistraat-Noord,56
+2023,buurten,AD05,Nieuwe Kerk e.o.,54
+2023,buurten,AD06,Spuistraat-Zuid,50
+2023,buurten,AD07,Begijnhofbuurt,46
+2023,buurten,AD08,Kalverdriehoek,56
+2023,buurten,AE01,Kop Zeedijk,46
+2023,buurten,AE02,Oude Kerk e.o.,47
+2023,buurten,AE03,Burgwallen-Oost,42
+2023,buurten,AE04,Nes e.o.,55
+2023,buurten,AE05,BG-terrein e.o.,58
+2023,buurten,AF01,Oosterdokseiland,53
+2023,buurten,AF02,Lastage,58
+2023,buurten,AF03,Scheepvaarthuisbuurt,63
+2023,buurten,AF04,Rapenburg,52
+2023,buurten,AF05,Nieuwmarkt,40
+2023,buurten,AF06,Uilenburg,52
+2023,buurten,AF07,Valkenburg,58
+2023,buurten,AF08,Zuiderkerkbuurt,46
+2023,buurten,AF09,Waterloopleinbuurt,49
+2023,buurten,AG01,Leidsegracht-Zuid,58
+2023,buurten,AG02,Geelvinckbuurt,53
+2023,buurten,AG03,Rembrandtplein e.o.,41
+2023,buurten,AG04,Spiegelbuurt,61
+2023,buurten,AG05,Vijzelstraatbuurt,62
+2023,buurten,AG06,Amstelveldbuurt,64
+2023,buurten,AH01,Leidsebuurt-Noordwest,56
+2023,buurten,AH02,Leidsebuurt-Noordoost,58
+2023,buurten,AH03,Weteringbuurt,62
+2023,buurten,AH04,Utrechtsebuurt-Zuid,58
+2023,buurten,AH05,Leidsebuurt-Zuidwest,49
+2023,buurten,AH06,Leidsebuurt-Zuidoost,53
+2023,buurten,AH07,Den Texbuurt,62
+2023,buurten,AH08,Frederikspleinbuurt,60
+2023,buurten,AJ01,Weesperbuurt,55
+2023,buurten,AJ02,Plantage,65
+2023,buurten,AJ03,Sarphatistrook,59
+2023,buurten,AJ04,Alexanderplein e.o.,65
+2023,buurten,AK01,Marine-Etablissement,37
+2023,buurten,AK02,Kattenburg,46
+2023,buurten,AK03,Wittenburg,37
+2023,buurten,AK04,Oostenburg,54
+2023,buurten,AK05,Czaar Peterbuurt,44
+2023,buurten,AK06,Het Funen,67
+2023,buurten,AK07,Kadijken,51
+2023,buurten,AK08,Kazernebuurt,44
+2023,buurten,BB03,Minervahaven-Noordoost,69
+2023,buurten,EA03,Woon- en Groengebied Sloterdijk,68
+2023,buurten,EB04,Spaarndammerbuurt-Noordwest,38
+2023,buurten,EB05,Spaarndammerbuurt-Midden,44
+2023,buurten,EB06,Spaarndammerbuurt-Zuidwest,44
+2023,buurten,EB07,Spaarndammerbuurt-Noordoost,38
+2023,buurten,EB08,Zeeheldenbuurt,39
+2023,buurten,EB10,Spaarndammerbuurt-Zuidoost,42
+2023,buurten,EC01,Houthavens-West,73
+2023,buurten,EC02,Houthavens-Oost,56
+2023,buurten,ED01,Kolenkitbuurt-Noord,27
+2023,buurten,ED02,Kolenkitbuurt-Zuid,38
+2023,buurten,ED03,Laan van Spartaan,54
+2023,buurten,ED04,Robert Scottbuurt-West,38
+2023,buurten,EE01,Bosleeuw,37
+2023,buurten,EE02,Gibraltarbuurt,37
+2023,buurten,EE03,Bedrijventerrein Landlust,58
+2023,buurten,EE04,Landlust-Noord,37
+2023,buurten,EE05,Erasmusparkbuurt-Oost,52
+2023,buurten,EE06,Landlust-Zuid,48
+2023,buurten,EF01,Robert Scottbuurt-Oost,49
+2023,buurten,EF02,Erasmusparkbuurt-West,54
+2023,buurten,EG01,Bedrijvencentrum Westerkwartier,47
+2023,buurten,EG02,GWL-terrein,55
+2023,buurten,EG04,Marcanti,48
+2023,buurten,EH01,Westerstaatsman,51
+2023,buurten,EH02,Fannius Scholtenbuurt,44
+2023,buurten,EH03,Staatsliedenbuurt-Noordoost,32
+2023,buurten,EH04,De Wittenbuurt-Noord,47
+2023,buurten,EH05,De Wittenbuurt-Zuid,36
+2023,buurten,EH06,Buyskade e.o.,55
+2023,buurten,EJ01,Frederik Hendrikbuurt-Noord,52
+2023,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,46
+2023,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,46
+2023,buurten,EK01,Mercatorpark,1
+2023,buurten,EK02,Orteliusbuurt-Noord,41
+2023,buurten,EK03,Jan Maijenbuurt,36
+2023,buurten,EK04,John Franklinbuurt,40
+2023,buurten,EL01,Pieter van der Doesbuurt,43
+2023,buurten,EL02,Trompbuurt,59
+2023,buurten,EL03,Geuzenhofbuurt,62
+2023,buurten,EM01,Orteliusbuurt-Midden,49
+2023,buurten,EM02,Balboaplein e.o.,42
+2023,buurten,EM03,Orteliusbuurt-Zuid,47
+2023,buurten,EM04,Columbusplein e.o.,37
+2023,buurten,EN01,Filips van Almondekwartier,55
+2023,buurten,EN02,Kortenaerkwartier,49
+2023,buurten,EN03,Van Brakelkwartier,35
+2023,buurten,EN04,De Wester Quartier,39
+2023,buurten,EP01,Bellamybuurt-Noord,51
+2023,buurten,EP02,Bellamybuurt-Zuid,52
+2023,buurten,EQ01,Da Costabuurt-Noord,55
+2023,buurten,ER01,Postjeskade e.o.,54
+2023,buurten,ER02,Paramariboplein e.o.,58
+2023,buurten,ES01,Lootsbuurt,42
+2023,buurten,ES02,Borgerbuurt,30
+2023,buurten,ES03,Da Costabuurt-Zuid,54
+2023,buurten,ET01,Cremerbuurt-West,57
+2023,buurten,ET02,Vondelparkbuurt-West,59
+2023,buurten,EU01,Cremerbuurt-Oost,63
+2023,buurten,EU02,WG-terrein,52
+2023,buurten,EU03,Helmersbuurt-Oost,66
+2023,buurten,EV01,Vondelparkbuurt-Midden,54
+2023,buurten,EV02,Vondelparkbuurt-Oost,53
+2023,buurten,FA08,Sloterdijk Stationskwartier,42
+2023,buurten,FB02,De Eendracht,31
+2023,buurten,FB03,Ruys de Beerenbrouckbuurt,19
+2023,buurten,FB04,Eendrachtspark,24
+2023,buurten,FB05,Van Tijenbuurt,29
+2023,buurten,FB06,Dudokbuurt,19
+2023,buurten,FB07,Bakemabuurt,22
+2023,buurten,FB08,Wegener Sleeswijkbuurt,15
+2023,buurten,FC01,Jan de Louterbuurt,25
+2023,buurten,FC02,Lodewijk van Deysselbuurt,15
+2023,buurten,FC03,Confuciusbuurt,24
+2023,buurten,FD01,Arondeusbuurt,21
+2023,buurten,FD02,Coronelbuurt,50
+2023,buurten,FD03,Meerwaldtbuurt,17
+2023,buurten,FD04,Dobbebuurt,20
+2023,buurten,FE01,Dichtersbuurt,14
+2023,buurten,FE02,Louis Couperusbuurt,20
+2023,buurten,FE03,Noordoever Sloterplas,44
+2023,buurten,FF01,Osdorper Bovenpolder,36
+2023,buurten,FF03,Bedrijvenpark Lutkemeer,54
+2023,buurten,FG01,Middelveldsche Akerpolder,32
+2023,buurten,FG02,De Aker-West,45
+2023,buurten,FG03,De Aker-Oost,49
+2023,buurten,FH02,Dijkgraafpleinbuurt,25
+2023,buurten,FJ01,Reimerswaal,15
+2023,buurten,FJ02,Botteskerkbuurt,22
+2023,buurten,FJ03,Zuidwestkwadrant-Noord,23
+2023,buurten,FJ04,Zuidwestkwadrant-Zuid,35
+2023,buurten,FK01,Wildeman,14
+2023,buurten,FK02,Meer en Oever,39
+2023,buurten,FK03,Osdorpplein e.o.,32
+2023,buurten,FK04,Calandlaan/Lelylaan,28
+2023,buurten,FK05,Osdorp-Zuidoost,39
+2023,buurten,FL01,Oostoever Sloterplas,54
+2023,buurten,FL02,Emanuel van Meterenbuurt,37
+2023,buurten,FL03,Jacob Geelbuurt,17
+2023,buurten,FM01,Lucas/Andreasziekenhuis e.o.,56
+2023,buurten,FM02,Overtoomse Veld-Noord,33
+2023,buurten,FM03,Rembrandtpark-Noord,71
+2023,buurten,FM04,Overtoomse Veld-Zuid,41
+2023,buurten,FM05,Rembrandtpark-Zuid,63
+2023,buurten,FM06,Johan Jongkindbuurt,8
+2023,buurten,FN01,Louis Crispijnbuurt,31
+2023,buurten,FN02,Jacques Veltmanbuurt,41
+2023,buurten,FN03,Medisch Centrum Slotervaart,49
+2023,buurten,FN04,Staalmanbuurt,31
+2023,buurten,FP01,Schipluidenbuurt,59
+2023,buurten,FP02,Koningin Wilhelminaplein,61
+2023,buurten,FP03,Andreasterrein,56
+2023,buurten,FP04,Delflandpleinbuurt-West,43
+2023,buurten,FP05,Delflandpleinbuurt-Oost,40
+2023,buurten,FP06,Riekerhaven,23
+2023,buurten,FQ01,Dorp Sloten,52
+2023,buurten,FQ02,Nieuw-Sloten-Noordwest,45
+2023,buurten,FQ03,Nieuw-Sloten-Noordoost,41
+2023,buurten,FQ04,Nieuw-Sloten-Zuidwest,61
+2023,buurten,FQ05,Belgiëplein e.o.,38
+2023,buurten,FQ06,Nieuw-Sloten-Zuidoost,42
+2023,buurten,FQ07,Sloterweg e.o.,60
+2023,buurten,FQ08,Park Haagseweg,66
+2023,buurten,FQ09,Riekerpolder,58
+2023,buurten,FQ10,Nieuwe Meer,17
+2023,buurten,KA01,Westlandgrachtbuurt,58
+2023,buurten,KA02,Surinamepleinbuurt,61
+2023,buurten,KA03,Legmeerpleinbuurt,58
+2023,buurten,KA04,Aalsmeerwegbuurt-West,62
+2023,buurten,KA05,Aalsmeerwegbuurt-Oost,58
+2023,buurten,KA06,Bedrijventerrein Schinkel,40
+2023,buurten,KB01,Schinkelbuurt-Noord,55
+2023,buurten,KB02,Schinkelbuurt-Zuid,42
+2023,buurten,KC02,Willemsparkbuurt-Noord,66
+2023,buurten,KC03,Valeriusbuurt-West,64
+2023,buurten,KC04,Valeriusbuurt-Oost,69
+2023,buurten,KD02,Cornelis Schuytbuurt,68
+2023,buurten,KD03,Concertgebouwbuurt,68
+2023,buurten,KD04,P.C. Hooftbuurt,59
+2023,buurten,KD06,Banpleinbuurt,73
+2023,buurten,KD07,Hondecoeterbuurt,63
+2023,buurten,KD08,Johannes Vermeerbuurt,67
+2023,buurten,KD09,Duivelseiland,60
+2023,buurten,KD10,Harmoniehofbuurt,55
+2023,buurten,KE01,Frans Halsbuurt,52
+2023,buurten,KE02,Gerard Doubuurt,46
+2023,buurten,KE03,Hercules Seghersbuurt,47
+2023,buurten,KE04,Sarphatiparkbuurt,53
+2023,buurten,KE05,Hemonybuurt,60
+2023,buurten,KF01,Cornelis Troostbuurt,51
+2023,buurten,KF02,Lizzy Ansinghbuurt,45
+2023,buurten,KF03,Van der Helstpleinbuurt,55
+2023,buurten,KF04,Willibrordusbuurt,46
+2023,buurten,KG01,BurgemeesterTellegenbuurt-West,33
+2023,buurten,KG02,Burgemeester Tellegenbuurt-Oost,36
+2023,buurten,KG03,Diamantbuurt,32
+2023,buurten,KH01,Bertelmanpleinbuurt,32
+2023,buurten,KH02,Olympisch Stadion e.o.,53
+2023,buurten,KH03,Marathonbuurt-West,28
+2023,buurten,KH04,Marathonbuurt-Oost,37
+2023,buurten,KH05,Van Tuyllbuurt,58
+2023,buurten,KH06,IJsbaanpad e.o.,68
+2023,buurten,KJ01,Hiltonbuurt,73
+2023,buurten,KJ02,Minervabuurt-Noord,71
+2023,buurten,KJ03,Minervabuurt-Midden,69
+2023,buurten,KJ04,Minervabuurt-Zuid,67
+2023,buurten,KJ05,Beethovenbuurt,64
+2023,buurten,KJ06,Diepenbrockbuurt,75
+2023,buurten,KK01,Wielingenbuurt,66
+2023,buurten,KK02,Scheldebuurt-West,60
+2023,buurten,KK03,Scheldebuurt-Midden,66
+2023,buurten,KK04,Scheldebuurt-Oost,64
+2023,buurten,KK05,Veluwebuurt,49
+2023,buurten,KK06,Kop Zuidas,72
+2023,buurten,KL01,IJselbuurt-West,47
+2023,buurten,KL02,IJselbuurt-Oost,49
+2023,buurten,KM01,Kromme Mijdrechtbuurt,48
+2023,buurten,KM02,Rijnbuurt-West,26
+2023,buurten,KM03,Rijnbuurt-Midden,55
+2023,buurten,KM04,Rijnbuurt-Oost,60
+2023,buurten,KN01,Prinses Irenebuurt,71
+2023,buurten,KP01,Zuidas-Noord,49
+2023,buurten,KP03,VU-kwartier,31
+2023,buurten,KP04,Zuidas-Zuid,57
+2023,buurten,KP05,Vivaldi,51
+2023,buurten,KQ01,Amsterdamse Bos,29
+2023,buurten,KQ03,Buitenveldert-West-Midden,59
+2023,buurten,KQ04,Gelderlandpleinbuurt,48
+2023,buurten,KQ05,Buitenveldert-Zuidwest,52
+2023,buurten,KQ06,Buitenveldert-Zuid-Midden,50
+2023,buurten,KR01,De Klenckebuurt,45
+2023,buurten,KR02,Buitenveldert-Oost-Midden,37
+2023,buurten,KR03,Buitenveldert-Zuidoost,51
+2023,buurten,MA01,Java-eiland,60
+2023,buurten,MA02,KNSM-eiland,57
+2023,buurten,MA03,Oostelijke Handelskade,61
+2023,buurten,MA04,Rietlanden,58
+2023,buurten,MA05,Sporenburg,70
+2023,buurten,MA06,Borneo,64
+2023,buurten,MA07,Entrepot-Noordwest,43
+2023,buurten,MA09,Architectenbuurt,51
+2023,buurten,MA10,Cruquiusbuurt,72
+2023,buurten,MA11,Bedrijvengebied Zeeburgerkade,48
+2023,buurten,MB01,Weesperzijde-Noord,69
+2023,buurten,MB02,Weesperzijde-Midden/Zuid,60
+2023,buurten,MB03,Parooldriehoek,34
+2023,buurten,MC01,Oosterparkbuurt-Noordwest,46
+2023,buurten,MC02,Oosterpark,27
+2023,buurten,MC03,Oosterparkbuurt-Zuidwest,37
+2023,buurten,MC04,Oosterparkbuurt-Zuidoost,51
+2023,buurten,MD01,Transvaalbuurt-West,39
+2023,buurten,MD02,Transvaalbuurt-Oost,42
+2023,buurten,ME01,Dapperbuurt-Noord,41
+2023,buurten,ME02,Dapperbuurt-Zuid,42
+2023,buurten,ME03,Oostpoort,53
+2023,buurten,MF01,Timorpleinbuurt-Noord,49
+2023,buurten,MF02,Timorpleinbuurt-Zuid,46
+2023,buurten,MF03,Ambonpleinbuurt,30
+2023,buurten,MG01,Makassarpleinbuurt,31
+2023,buurten,MG02,Zeeburgerdijk-Oost,56
+2023,buurten,MG03,Sumatraplantsoenbuurt,36
+2023,buurten,MH02,Sportheldenbuurt,57
+2023,buurten,MH04,Baaibuurt-West,67
+2023,buurten,MH05,Baaibuurt-Oost,48
+2023,buurten,MH06,Bovendiep/Diemerpark,46
+2023,buurten,MJ01,Steigereiland-Zuid,61
+2023,buurten,MJ02,Steigereiland-Noord,56
+2023,buurten,MJ03,Rieteilanden-West,73
+2023,buurten,MJ04,Joris Ivenspleinbuurt,48
+2023,buurten,MJ05,Ed Pelsterparkbuurt,52
+2023,buurten,MK04,Centrumeiland,67
+2023,buurten,ML01,Havenkwartier IJburg,36
+2023,buurten,ML02,Theo van Goghparkbuurt,60
+2023,buurten,ML03,Rieteiland-Oost,90
+2023,buurten,MM01,Van der Kunbuurt,21
+2023,buurten,MM02,De Eenhoorn,50
+2023,buurten,MM03,Don Bosco,60
+2023,buurten,MM04,Julianapark,71
+2023,buurten,MM06,Tuindorp Amstelstation,14
+2023,buurten,MM07,De Wetbuurt,48
+2023,buurten,MM08,Tuindorp Frankendael,38
+2023,buurten,MN01,Linnaeusparkbuurt,69
+2023,buurten,MN02,Middenmeer-Noord,67
+2023,buurten,MN03,Middenmeer-Zuid,67
+2023,buurten,MN04,Science Park-Noord,77
+2023,buurten,MN05,Science Park-Zuid,30
+2023,buurten,MN06,Sportpark Middenmeer-Zuid,56
+2023,buurten,MN07,Sportpark Middenmeer-Noord,19
+2023,buurten,MN08,Park de Meer,58
+2023,buurten,MP03,Betondorp,31
+2023,buurten,MQ01,De Omval,69
+2023,buurten,MQ03,Amstelglorie,56
+2023,buurten,MQ04,Amstelkwartier-West,68
+2023,buurten,MQ05,Amstelkwartier-Noord,73
+2023,buurten,MQ06,Amstelkwartier-Zuid,24
+2023,buurten,MQ07,Weespertrekvaart,64
+2023,buurten,NA01,Noorder IJplas,51
+2023,buurten,NA02,Melkweg/Oostzanerwerf,23
+2023,buurten,NA03,Walvisbuurt,42
+2023,buurten,NA04,Twiske-West,47
+2023,buurten,NA05,Oostzanerdijk,61
+2023,buurten,NA06,Circus/Kermisbuurt,29
+2023,buurten,NA07,Molenwijk,16
+2023,buurten,NB03,NDSM terrein,62
+2023,buurten,NB04,Buiksloterham-Zuid,54
+2023,buurten,NB05,Buiksloterham-Noord,70
+2023,buurten,NB06,Klaprozenbuurt,55
+2023,buurten,NB07,Overhoeks,65
+2023,buurten,NC01,Tuindorp Oostzaan-West,23
+2023,buurten,NC02,Tuindorp Oostzaan-Oost,28
+2023,buurten,NC03,Terrasdorp,24
+2023,buurten,NC04,De Bongerd,57
+2023,buurten,ND01,Twiske-Oost,30
+2023,buurten,ND02,Kadoelen,58
+2023,buurten,NE01,Banne-Noordwest,17
+2023,buurten,NE02,Banne-Noordoost,23
+2023,buurten,NE03,Banne-Zuidwest,21
+2023,buurten,NE04,Banne-Zuidoost,35
+2023,buurten,NE05,Buiksloterbreek,70
+2023,buurten,NE06,Marjoleinterrein,53
+2023,buurten,NF01,Buiksloterdijk-West,78
+2023,buurten,NF02,Buiksloterdijk-Oost,81
+2023,buurten,NF03,Nieuwendammerdijk-West,74
+2023,buurten,NF04,Nieuwendammerdijk-Oost,81
+2023,buurten,NG01,Elzenhagen-Noord,62
+2023,buurten,NG02,Elzenhagen-Zuid,30
+2023,buurten,NG03,Nintemanterrein,83
+2023,buurten,NH01,Buikslotermeer-Noord,42
+2023,buurten,NH02,De Kleine Wereld,14
+2023,buurten,NH03,Loenermark,35
+2023,buurten,NH04,Buikslotermeerplein,20
+2023,buurten,NH05,Plan van Gool,25
+2023,buurten,NH06,Rode Kruisbuurt,59
+2023,buurten,NJ01,Markengouw-Noord,41
+2023,buurten,NJ02,Markengouw-Midden,26
+2023,buurten,NJ03,Markengouw-Zuid,24
+2023,buurten,NJ04,Werengouw-Noord,46
+2023,buurten,NJ05,Werengouw-Midden,24
+2023,buurten,NJ06,Werengouw-Zuid,32
+2023,buurten,NK01,Bloemenbuurt-Noord,27
+2023,buurten,NK02,Bloemenbuurt-Zuid,25
+2023,buurten,NK03,Van der Pekbuurt,23
+2023,buurten,NL01,Vogelbuurt-Noord,32
+2023,buurten,NL02,Vliegenbos,69
+2023,buurten,NL03,Vogelbuurt-Zuid,27
+2023,buurten,NL04,IJplein e.o.,26
+2023,buurten,NM01,Blauwe Zand,24
+2023,buurten,NN01,Tuindorp Nieuwendam-West,31
+2023,buurten,NN02,Tuindorp Nieuwendam-Oost,31
+2023,buurten,NP01,Hamerstraatkwartier-West,32
+2023,buurten,NQ03,Zunderdorp,51
+2023,buurten,NQ04,Schellingwoude-West,76
+2023,buurten,NQ05,Schellingwoude-Oost,69
+2023,buurten,NQ08,Holysloot,51
+2023,buurten,NQ09,Ransdorp,63
+2023,buurten,NQ10,Durgerdam,67
+2023,buurten,SA01,Landelijk gebied Driemond,72
+2023,buurten,SA02,Dorp Driemond,39
+2023,buurten,TA03,Amstel III deel A/B-Noord,26
+2023,buurten,TA05,Amstel III deel A/B-Zuid,64
+2023,buurten,TA07,Hoge Dijk,31
+2023,buurten,TB01,Venserpolder-West,21
+2023,buurten,TB02,Venserpolder-Oost,26
+2023,buurten,TC01,D-buurt,60
+2023,buurten,TC02,F-buurt,31
+2023,buurten,TC03,Amsterdamse Poort,7
+2023,buurten,TC04,Vogeltjeswei,35
+2023,buurten,TD01,Hoptille,28
+2023,buurten,TD02,Rechte H-buurt,14
+2023,buurten,TD03,Hakfort/Huigenbos,13
+2023,buurten,TD04,Huntum,55
+2023,buurten,TE01,E-buurt,45
+2023,buurten,TE02,G-buurt-West,29
+2023,buurten,TE03,G-buurt-Noord,9
+2023,buurten,TF01,G-buurt-Oost,44
+2023,buurten,TF02,Grunder/Koningshoef,35
+2023,buurten,TF03,Kantershof,28
+2023,buurten,TG01,Bijlmermuseum-Noord,11
+2023,buurten,TG02,Bijlmermuseum-Zuid,20
+2023,buurten,TG03,De Kameleon e.o.,17
+2023,buurten,TH01,Gooise Kant,47
+2023,buurten,TH02,Kortvoort,16
+2023,buurten,TH03,Kelbergen,18
+2023,buurten,TH04,K-buurt-Zuidwest,29
+2023,buurten,TH05,K-buurt-Zuidoost,36
+2023,buurten,TJ01,Holendrecht-West,8
+2023,buurten,TJ02,Holendrecht-Oost,35
+2023,buurten,TJ03,Holendrecht-Zuid,14
+2023,buurten,TK01,L-buurt,36
+2023,buurten,TL01,Reigersbos 1,21
+2023,buurten,TL02,Reigersbos 2,23
+2023,buurten,TL03,Reigersbos 3,23
+2023,buurten,TL04,Reigersbos 4,33
+2023,buurten,TM01,Gein 1,19
+2023,buurten,TM02,Gein 2,20
+2023,buurten,TM03,Gein 3,46
+2023,buurten,TM04,Gein 4,28
+2022,buurten,AA01,Planciusbuurt-Noord,39
+2022,buurten,AA02,Westelijke eilanden,50
+2022,buurten,AA03,Westerdokseiland,57
+2022,buurten,AA04,Planciusbuurt-Zuid,25
+2022,buurten,AA05,Haarlemmerbuurt-West,44
+2022,buurten,AA06,Haarlemmerbuurt-Oost,51
+2022,buurten,AB01,Marnixbuurt-Noord,42
+2022,buurten,AB02,Driehoekbuurt,49
+2022,buurten,AB03,Anjeliersbuurt-Noord,51
+2022,buurten,AB04,Zaagpoortbuurt,37
+2022,buurten,AB05,Anjeliersbuurt-Zuid,46
+2022,buurten,AB06,Marnixbuurt-Midden,58
+2022,buurten,AB07,Bloemgrachtbuurt,54
+2022,buurten,AB08,Groenmarktkadebuurt,66
+2022,buurten,AB09,Marnixbuurt-Zuid,46
+2022,buurten,AB10,Elandsgrachtbuurt,47
+2022,buurten,AB11,Passeerdersgrachtbuurt,49
+2022,buurten,AC01,Langestraat e.o.,62
+2022,buurten,AC02,Leliegracht e.o.,60
+2022,buurten,AC03,Felix Meritisbuurt,62
+2022,buurten,AC04,Leidsegracht-Noord,59
+2022,buurten,AD02,Hemelrijk,47
+2022,buurten,AD03,Nieuwendijk-Noord,47
+2022,buurten,AD04,Spuistraat-Noord,58
+2022,buurten,AD05,Nieuwe Kerk e.o.,50
+2022,buurten,AD06,Spuistraat-Zuid,48
+2022,buurten,AD07,Begijnhofbuurt,43
+2022,buurten,AD08,Kalverdriehoek,54
+2022,buurten,AE01,Kop Zeedijk,47
+2022,buurten,AE02,Oude Kerk e.o.,48
+2022,buurten,AE03,Burgwallen-Oost,45
+2022,buurten,AE04,Nes e.o.,54
+2022,buurten,AE05,BG-terrein e.o.,58
+2022,buurten,AF01,Oosterdokseiland,54
+2022,buurten,AF02,Lastage,56
+2022,buurten,AF03,Scheepvaarthuisbuurt,66
+2022,buurten,AF04,Rapenburg,52
+2022,buurten,AF05,Nieuwmarkt,39
+2022,buurten,AF06,Uilenburg,52
+2022,buurten,AF07,Valkenburg,58
+2022,buurten,AF08,Zuiderkerkbuurt,46
+2022,buurten,AF09,Waterloopleinbuurt,49
+2022,buurten,AG01,Leidsegracht-Zuid,60
+2022,buurten,AG02,Geelvinckbuurt,50
+2022,buurten,AG03,Rembrandtplein e.o.,42
+2022,buurten,AG04,Spiegelbuurt,61
+2022,buurten,AG05,Vijzelstraatbuurt,62
+2022,buurten,AG06,Amstelveldbuurt,65
+2022,buurten,AH01,Leidsebuurt-Noordwest,52
+2022,buurten,AH02,Leidsebuurt-Noordoost,57
+2022,buurten,AH03,Weteringbuurt,61
+2022,buurten,AH04,Utrechtsebuurt-Zuid,58
+2022,buurten,AH05,Leidsebuurt-Zuidwest,51
+2022,buurten,AH06,Leidsebuurt-Zuidoost,52
+2022,buurten,AH07,Den Texbuurt,64
+2022,buurten,AH08,Frederikspleinbuurt,60
+2022,buurten,AJ01,Weesperbuurt,55
+2022,buurten,AJ02,Plantage,61
+2022,buurten,AJ03,Sarphatistrook,58
+2022,buurten,AJ04,Alexanderplein e.o.,65
+2022,buurten,AK01,Marine-Etablissement,47
+2022,buurten,AK02,Kattenburg,47
+2022,buurten,AK03,Wittenburg,36
+2022,buurten,AK04,Oostenburg,45
+2022,buurten,AK05,Czaar Peterbuurt,45
+2022,buurten,AK06,Het Funen,67
+2022,buurten,AK07,Kadijken,52
+2022,buurten,AK08,Kazernebuurt,45
+2022,buurten,BB03,Minervahaven-Noordoost,70
+2022,buurten,EA03,Woon- en Groengebied Sloterdijk,71
+2022,buurten,EB04,Spaarndammerbuurt-Noordwest,39
+2022,buurten,EB05,Spaarndammerbuurt-Midden,45
+2022,buurten,EB06,Spaarndammerbuurt-Zuidwest,43
+2022,buurten,EB07,Spaarndammerbuurt-Noordoost,36
+2022,buurten,EB08,Zeeheldenbuurt,40
+2022,buurten,EB10,Spaarndammerbuurt-Zuidoost,42
+2022,buurten,EC01,Houthavens-West,75
+2022,buurten,EC02,Houthavens-Oost,56
+2022,buurten,ED01,Kolenkitbuurt-Noord,28
+2022,buurten,ED02,Kolenkitbuurt-Zuid,38
+2022,buurten,ED03,Laan van Spartaan,54
+2022,buurten,ED04,Robert Scottbuurt-West,37
+2022,buurten,EE01,Bosleeuw,37
+2022,buurten,EE02,Gibraltarbuurt,36
+2022,buurten,EE03,Bedrijventerrein Landlust,59
+2022,buurten,EE04,Landlust-Noord,37
+2022,buurten,EE05,Erasmusparkbuurt-Oost,52
+2022,buurten,EE06,Landlust-Zuid,48
+2022,buurten,EF01,Robert Scottbuurt-Oost,48
+2022,buurten,EF02,Erasmusparkbuurt-West,55
+2022,buurten,EG01,Bedrijvencentrum Westerkwartier,38
+2022,buurten,EG02,GWL-terrein,54
+2022,buurten,EG04,Marcanti,48
+2022,buurten,EH01,Westerstaatsman,50
+2022,buurten,EH02,Fannius Scholtenbuurt,44
+2022,buurten,EH03,Staatsliedenbuurt-Noordoost,33
+2022,buurten,EH04,De Wittenbuurt-Noord,46
+2022,buurten,EH05,De Wittenbuurt-Zuid,34
+2022,buurten,EH06,Buyskade e.o.,57
+2022,buurten,EJ01,Frederik Hendrikbuurt-Noord,52
+2022,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,46
+2022,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,46
+2022,buurten,EK01,Mercatorpark,1
+2022,buurten,EK02,Orteliusbuurt-Noord,40
+2022,buurten,EK03,Jan Maijenbuurt,36
+2022,buurten,EK04,John Franklinbuurt,41
+2022,buurten,EL01,Pieter van der Doesbuurt,44
+2022,buurten,EL02,Trompbuurt,57
+2022,buurten,EL03,Geuzenhofbuurt,63
+2022,buurten,EM01,Orteliusbuurt-Midden,47
+2022,buurten,EM02,Balboaplein e.o.,43
+2022,buurten,EM03,Orteliusbuurt-Zuid,47
+2022,buurten,EM04,Columbusplein e.o.,38
+2022,buurten,EN01,Filips van Almondekwartier,56
+2022,buurten,EN02,Kortenaerkwartier,50
+2022,buurten,EN03,Van Brakelkwartier,35
+2022,buurten,EN04,De Wester Quartier,38
+2022,buurten,EP01,Bellamybuurt-Noord,45
+2022,buurten,EP02,Bellamybuurt-Zuid,52
+2022,buurten,EQ01,Da Costabuurt-Noord,54
+2022,buurten,ER01,Postjeskade e.o.,54
+2022,buurten,ER02,Paramariboplein e.o.,58
+2022,buurten,ES01,Lootsbuurt,44
+2022,buurten,ES02,Borgerbuurt,30
+2022,buurten,ES03,Da Costabuurt-Zuid,55
+2022,buurten,ET01,Cremerbuurt-West,58
+2022,buurten,ET02,Vondelparkbuurt-West,60
+2022,buurten,EU01,Cremerbuurt-Oost,63
+2022,buurten,EU02,WG-terrein,52
+2022,buurten,EU03,Helmersbuurt-Oost,67
+2022,buurten,EV01,Vondelparkbuurt-Midden,57
+2022,buurten,EV02,Vondelparkbuurt-Oost,59
+2022,buurten,FA03,Sloterdijk Poort-Zuid,10
+2022,buurten,FA08,Sloterdijk Stationskwartier,33
+2022,buurten,FB02,De Eendracht,34
+2022,buurten,FB03,Ruys de Beerenbrouckbuurt,20
+2022,buurten,FB04,Eendrachtspark,28
+2022,buurten,FB05,Van Tijenbuurt,31
+2022,buurten,FB06,Dudokbuurt,20
+2022,buurten,FB07,Bakemabuurt,23
+2022,buurten,FB08,Wegener Sleeswijkbuurt,15
+2022,buurten,FC01,Jan de Louterbuurt,24
+2022,buurten,FC02,Lodewijk van Deysselbuurt,14
+2022,buurten,FC03,Confuciusbuurt,24
+2022,buurten,FD01,Arondeusbuurt,21
+2022,buurten,FD02,Coronelbuurt,49
+2022,buurten,FD03,Meerwaldtbuurt,17
+2022,buurten,FD04,Dobbebuurt,20
+2022,buurten,FE01,Dichtersbuurt,16
+2022,buurten,FE02,Louis Couperusbuurt,20
+2022,buurten,FE03,Noordoever Sloterplas,43
+2022,buurten,FF01,Osdorper Bovenpolder,36
+2022,buurten,FF03,Bedrijvenpark Lutkemeer,37
+2022,buurten,FG01,Middelveldsche Akerpolder,32
+2022,buurten,FG02,De Aker-West,47
+2022,buurten,FG03,De Aker-Oost,49
+2022,buurten,FH02,Dijkgraafpleinbuurt,26
+2022,buurten,FJ01,Reimerswaal,16
+2022,buurten,FJ02,Botteskerkbuurt,22
+2022,buurten,FJ03,Zuidwestkwadrant-Noord,23
+2022,buurten,FJ04,Zuidwestkwadrant-Zuid,36
+2022,buurten,FK01,Wildeman,13
+2022,buurten,FK02,Meer en Oever,40
+2022,buurten,FK03,Osdorpplein e.o.,34
+2022,buurten,FK04,Calandlaan/Lelylaan,28
+2022,buurten,FK05,Osdorp-Zuidoost,37
+2022,buurten,FL01,Oostoever Sloterplas,53
+2022,buurten,FL02,Emanuel van Meterenbuurt,36
+2022,buurten,FL03,Jacob Geelbuurt,18
+2022,buurten,FM01,Lucas/Andreasziekenhuis e.o.,64
+2022,buurten,FM02,Overtoomse Veld-Noord,34
+2022,buurten,FM03,Rembrandtpark-Noord,72
+2022,buurten,FM04,Overtoomse Veld-Zuid,41
+2022,buurten,FM05,Rembrandtpark-Zuid,64
+2022,buurten,FM06,Johan Jongkindbuurt,11
+2022,buurten,FN01,Louis Crispijnbuurt,30
+2022,buurten,FN02,Jacques Veltmanbuurt,39
+2022,buurten,FN03,Medisch Centrum Slotervaart,45
+2022,buurten,FN04,Staalmanbuurt,31
+2022,buurten,FP01,Schipluidenbuurt,68
+2022,buurten,FP02,Koningin Wilhelminaplein,63
+2022,buurten,FP03,Andreasterrein,56
+2022,buurten,FP04,Delflandpleinbuurt-West,42
+2022,buurten,FP05,Delflandpleinbuurt-Oost,40
+2022,buurten,FP06,Riekerhaven,20
+2022,buurten,FQ01,Dorp Sloten,50
+2022,buurten,FQ02,Nieuw-Sloten-Noordwest,46
+2022,buurten,FQ03,Nieuw-Sloten-Noordoost,42
+2022,buurten,FQ04,Nieuw-Sloten-Zuidwest,62
+2022,buurten,FQ05,Belgiëplein e.o.,38
+2022,buurten,FQ06,Nieuw-Sloten-Zuidoost,41
+2022,buurten,FQ07,Sloterweg e.o.,53
+2022,buurten,FQ08,Park Haagseweg,66
+2022,buurten,FQ09,Riekerpolder,64
+2022,buurten,FQ10,Nieuwe Meer,20
+2022,buurten,KA01,Westlandgrachtbuurt,59
+2022,buurten,KA02,Surinamepleinbuurt,60
+2022,buurten,KA03,Legmeerpleinbuurt,59
+2022,buurten,KA04,Aalsmeerwegbuurt-West,63
+2022,buurten,KA05,Aalsmeerwegbuurt-Oost,59
+2022,buurten,KA06,Bedrijventerrein Schinkel,39
+2022,buurten,KB01,Schinkelbuurt-Noord,57
+2022,buurten,KB02,Schinkelbuurt-Zuid,41
+2022,buurten,KC02,Willemsparkbuurt-Noord,66
+2022,buurten,KC03,Valeriusbuurt-West,65
+2022,buurten,KC04,Valeriusbuurt-Oost,69
+2022,buurten,KD02,Cornelis Schuytbuurt,69
+2022,buurten,KD03,Concertgebouwbuurt,66
+2022,buurten,KD04,P.C. Hooftbuurt,61
+2022,buurten,KD06,Banpleinbuurt,73
+2022,buurten,KD07,Hondecoeterbuurt,65
+2022,buurten,KD08,Johannes Vermeerbuurt,66
+2022,buurten,KD09,Duivelseiland,62
+2022,buurten,KD10,Harmoniehofbuurt,58
+2022,buurten,KE01,Frans Halsbuurt,53
+2022,buurten,KE02,Gerard Doubuurt,46
+2022,buurten,KE03,Hercules Seghersbuurt,46
+2022,buurten,KE04,Sarphatiparkbuurt,52
+2022,buurten,KE05,Hemonybuurt,60
+2022,buurten,KF01,Cornelis Troostbuurt,54
+2022,buurten,KF02,Lizzy Ansinghbuurt,47
+2022,buurten,KF03,Van der Helstpleinbuurt,55
+2022,buurten,KF04,Willibrordusbuurt,46
+2022,buurten,KG01,BurgemeesterTellegenbuurt-West,33
+2022,buurten,KG02,Burgemeester Tellegenbuurt-Oost,36
+2022,buurten,KG03,Diamantbuurt,33
+2022,buurten,KH01,Bertelmanpleinbuurt,35
+2022,buurten,KH02,Olympisch Stadion e.o.,52
+2022,buurten,KH03,Marathonbuurt-West,29
+2022,buurten,KH04,Marathonbuurt-Oost,37
+2022,buurten,KH05,Van Tuyllbuurt,58
+2022,buurten,KH06,IJsbaanpad e.o.,69
+2022,buurten,KJ01,Hiltonbuurt,68
+2022,buurten,KJ02,Minervabuurt-Noord,72
+2022,buurten,KJ03,Minervabuurt-Midden,69
+2022,buurten,KJ04,Minervabuurt-Zuid,69
+2022,buurten,KJ05,Beethovenbuurt,69
+2022,buurten,KJ06,Diepenbrockbuurt,76
+2022,buurten,KK01,Wielingenbuurt,67
+2022,buurten,KK02,Scheldebuurt-West,60
+2022,buurten,KK03,Scheldebuurt-Midden,66
+2022,buurten,KK04,Scheldebuurt-Oost,64
+2022,buurten,KK05,Veluwebuurt,50
+2022,buurten,KK06,Kop Zuidas,73
+2022,buurten,KL01,IJselbuurt-West,46
+2022,buurten,KL02,IJselbuurt-Oost,49
+2022,buurten,KM01,Kromme Mijdrechtbuurt,48
+2022,buurten,KM02,Rijnbuurt-West,26
+2022,buurten,KM03,Rijnbuurt-Midden,57
+2022,buurten,KM04,Rijnbuurt-Oost,59
+2022,buurten,KN01,Prinses Irenebuurt,71
+2022,buurten,KP01,Zuidas-Noord,56
+2022,buurten,KP03,VU-kwartier,29
+2022,buurten,KP04,Zuidas-Zuid,60
+2022,buurten,KP05,Vivaldi,77
+2022,buurten,KQ01,Amsterdamse Bos,41
+2022,buurten,KQ03,Buitenveldert-West-Midden,60
+2022,buurten,KQ04,Gelderlandpleinbuurt,48
+2022,buurten,KQ05,Buitenveldert-Zuidwest,51
+2022,buurten,KQ06,Buitenveldert-Zuid-Midden,49
+2022,buurten,KR01,De Klenckebuurt,47
+2022,buurten,KR02,Buitenveldert-Oost-Midden,38
+2022,buurten,KR03,Buitenveldert-Zuidoost,50
+2022,buurten,MA01,Java-eiland,65
+2022,buurten,MA02,KNSM-eiland,56
+2022,buurten,MA03,Oostelijke Handelskade,60
+2022,buurten,MA04,Rietlanden,59
+2022,buurten,MA05,Sporenburg,70
+2022,buurten,MA06,Borneo,65
+2022,buurten,MA07,Entrepot-Noordwest,44
+2022,buurten,MA09,Architectenbuurt,50
+2022,buurten,MA10,Cruquiusbuurt,74
+2022,buurten,MA11,Bedrijvengebied Zeeburgerkade,50
+2022,buurten,MB01,Weesperzijde-Noord,68
+2022,buurten,MB02,Weesperzijde-Midden/Zuid,62
+2022,buurten,MB03,Parooldriehoek,47
+2022,buurten,MC01,Oosterparkbuurt-Noordwest,46
+2022,buurten,MC02,Oosterpark,36
+2022,buurten,MC03,Oosterparkbuurt-Zuidwest,37
+2022,buurten,MC04,Oosterparkbuurt-Zuidoost,51
+2022,buurten,MD01,Transvaalbuurt-West,39
+2022,buurten,MD02,Transvaalbuurt-Oost,41
+2022,buurten,ME01,Dapperbuurt-Noord,40
+2022,buurten,ME02,Dapperbuurt-Zuid,42
+2022,buurten,ME03,Oostpoort,54
+2022,buurten,MF01,Timorpleinbuurt-Noord,49
+2022,buurten,MF02,Timorpleinbuurt-Zuid,47
+2022,buurten,MF03,Ambonpleinbuurt,30
+2022,buurten,MG01,Makassarpleinbuurt,32
+2022,buurten,MG02,Zeeburgerdijk-Oost,54
+2022,buurten,MG03,Sumatraplantsoenbuurt,33
+2022,buurten,MH02,Sportheldenbuurt,57
+2022,buurten,MH04,Baaibuurt-West,68
+2022,buurten,MH05,Baaibuurt-Oost,76
+2022,buurten,MH06,Bovendiep/Diemerpark,49
+2022,buurten,MJ01,Steigereiland-Zuid,61
+2022,buurten,MJ02,Steigereiland-Noord,55
+2022,buurten,MJ03,Rieteilanden-West,71
+2022,buurten,MJ04,Joris Ivenspleinbuurt,48
+2022,buurten,MJ05,Ed Pelsterparkbuurt,52
+2022,buurten,MK04,Centrumeiland,81
+2022,buurten,ML01,Havenkwartier IJburg,33
+2022,buurten,ML02,Theo van Goghparkbuurt,60
+2022,buurten,ML03,Rieteiland-Oost,90
+2022,buurten,MM01,Van der Kunbuurt,20
+2022,buurten,MM02,De Eenhoorn,53
+2022,buurten,MM03,Don Bosco,60
+2022,buurten,MM04,Julianapark,69
+2022,buurten,MM06,Tuindorp Amstelstation,14
+2022,buurten,MM07,De Wetbuurt,47
+2022,buurten,MM08,Tuindorp Frankendael,40
+2022,buurten,MN01,Linnaeusparkbuurt,69
+2022,buurten,MN02,Middenmeer-Noord,67
+2022,buurten,MN03,Middenmeer-Zuid,67
+2022,buurten,MN04,Science Park-Noord,77
+2022,buurten,MN05,Science Park-Zuid,36
+2022,buurten,MN06,Sportpark Middenmeer-Zuid,53
+2022,buurten,MN07,Sportpark Middenmeer-Noord,28
+2022,buurten,MN08,Park de Meer,58
+2022,buurten,MP03,Betondorp,31
+2022,buurten,MQ01,De Omval,69
+2022,buurten,MQ03,Amstelglorie,57
+2022,buurten,MQ04,Amstelkwartier-West,73
+2022,buurten,MQ05,Amstelkwartier-Noord,74
+2022,buurten,MQ07,Weespertrekvaart,68
+2022,buurten,NA01,Noorder IJplas,47
+2022,buurten,NA02,Melkweg/Oostzanerwerf,25
+2022,buurten,NA03,Walvisbuurt,39
+2022,buurten,NA04,Twiske-West,48
+2022,buurten,NA05,Oostzanerdijk,63
+2022,buurten,NA06,Circus/Kermisbuurt,30
+2022,buurten,NA07,Molenwijk,15
+2022,buurten,NB03,NDSM terrein,65
+2022,buurten,NB04,Buiksloterham-Zuid,56
+2022,buurten,NB05,Buiksloterham-Noord,78
+2022,buurten,NB06,Klaprozenbuurt,46
+2022,buurten,NB07,Overhoeks,65
+2022,buurten,NC01,Tuindorp Oostzaan-West,22
+2022,buurten,NC02,Tuindorp Oostzaan-Oost,27
+2022,buurten,NC03,Terrasdorp,25
+2022,buurten,NC04,De Bongerd,56
+2022,buurten,ND01,Twiske-Oost,30
+2022,buurten,ND02,Kadoelen,59
+2022,buurten,NE01,Banne-Noordwest,16
+2022,buurten,NE02,Banne-Noordoost,23
+2022,buurten,NE03,Banne-Zuidwest,23
+2022,buurten,NE04,Banne-Zuidoost,35
+2022,buurten,NE05,Buiksloterbreek,72
+2022,buurten,NE06,Marjoleinterrein,51
+2022,buurten,NF01,Buiksloterdijk-West,78
+2022,buurten,NF02,Buiksloterdijk-Oost,83
+2022,buurten,NF03,Nieuwendammerdijk-West,75
+2022,buurten,NF04,Nieuwendammerdijk-Oost,80
+2022,buurten,NG01,Elzenhagen-Noord,64
+2022,buurten,NG02,Elzenhagen-Zuid,28
+2022,buurten,NG03,Nintemanterrein,84
+2022,buurten,NH01,Buikslotermeer-Noord,42
+2022,buurten,NH02,De Kleine Wereld,15
+2022,buurten,NH03,Loenermark,34
+2022,buurten,NH04,Buikslotermeerplein,21
+2022,buurten,NH05,Plan van Gool,26
+2022,buurten,NH06,Rode Kruisbuurt,61
+2022,buurten,NJ01,Markengouw-Noord,38
+2022,buurten,NJ02,Markengouw-Midden,26
+2022,buurten,NJ03,Markengouw-Zuid,23
+2022,buurten,NJ04,Werengouw-Noord,45
+2022,buurten,NJ05,Werengouw-Midden,24
+2022,buurten,NJ06,Werengouw-Zuid,30
+2022,buurten,NK01,Bloemenbuurt-Noord,28
+2022,buurten,NK02,Bloemenbuurt-Zuid,24
+2022,buurten,NK03,Van der Pekbuurt,20
+2022,buurten,NL01,Vogelbuurt-Noord,31
+2022,buurten,NL02,Vliegenbos,65
+2022,buurten,NL03,Vogelbuurt-Zuid,27
+2022,buurten,NL04,IJplein e.o.,26
+2022,buurten,NM01,Blauwe Zand,24
+2022,buurten,NN01,Tuindorp Nieuwendam-West,27
+2022,buurten,NN02,Tuindorp Nieuwendam-Oost,31
+2022,buurten,NP01,Hamerstraatkwartier-West,42
+2022,buurten,NQ03,Zunderdorp,51
+2022,buurten,NQ04,Schellingwoude-West,74
+2022,buurten,NQ05,Schellingwoude-Oost,73
+2022,buurten,NQ08,Holysloot,56
+2022,buurten,NQ09,Ransdorp,64
+2022,buurten,NQ10,Durgerdam,62
+2022,buurten,SA01,Landelijk gebied Driemond,77
+2022,buurten,SA02,Dorp Driemond,41
+2022,buurten,TA05,Amstel III deel A/B-Zuid,64
+2022,buurten,TA07,Hoge Dijk,26
+2022,buurten,TB01,Venserpolder-West,20
+2022,buurten,TB02,Venserpolder-Oost,26
+2022,buurten,TC01,D-buurt,58
+2022,buurten,TC02,F-buurt,32
+2022,buurten,TC03,Amsterdamse Poort,8
+2022,buurten,TC04,Vogeltjeswei,33
+2022,buurten,TD01,Hoptille,29
+2022,buurten,TD02,Rechte H-buurt,14
+2022,buurten,TD03,Hakfort/Huigenbos,15
+2022,buurten,TD04,Huntum,54
+2022,buurten,TE01,E-buurt,44
+2022,buurten,TE02,G-buurt-West,28
+2022,buurten,TE03,G-buurt-Noord,9
+2022,buurten,TF01,G-buurt-Oost,45
+2022,buurten,TF02,Grunder/Koningshoef,33
+2022,buurten,TF03,Kantershof,27
+2022,buurten,TG01,Bijlmermuseum-Noord,10
+2022,buurten,TG02,Bijlmermuseum-Zuid,20
+2022,buurten,TG03,De Kameleon e.o.,18
+2022,buurten,TH01,Gooise Kant,47
+2022,buurten,TH02,Kortvoort,15
+2022,buurten,TH03,Kelbergen,18
+2022,buurten,TH04,K-buurt-Zuidwest,29
+2022,buurten,TH05,K-buurt-Zuidoost,38
+2022,buurten,TJ01,Holendrecht-West,9
+2022,buurten,TJ02,Holendrecht-Oost,37
+2022,buurten,TJ03,Holendrecht-Zuid,14
+2022,buurten,TK01,L-buurt,37
+2022,buurten,TL01,Reigersbos 1,21
+2022,buurten,TL02,Reigersbos 2,23
+2022,buurten,TL03,Reigersbos 3,23
+2022,buurten,TL04,Reigersbos 4,33
+2022,buurten,TM01,Gein 1,18
+2022,buurten,TM02,Gein 2,19
+2022,buurten,TM03,Gein 3,44
+2022,buurten,TM04,Gein 4,28
+2021,buurten,AA01,Planciusbuurt-Noord,41
+2021,buurten,AA02,Westelijke eilanden,50
+2021,buurten,AA03,Westerdokseiland,57
+2021,buurten,AA04,Planciusbuurt-Zuid,25
+2021,buurten,AA05,Haarlemmerbuurt-West,45
+2021,buurten,AA06,Haarlemmerbuurt-Oost,50
+2021,buurten,AB01,Marnixbuurt-Noord,42
+2021,buurten,AB02,Driehoekbuurt,50
+2021,buurten,AB03,Anjeliersbuurt-Noord,51
+2021,buurten,AB04,Zaagpoortbuurt,36
+2021,buurten,AB05,Anjeliersbuurt-Zuid,47
+2021,buurten,AB06,Marnixbuurt-Midden,60
+2021,buurten,AB07,Bloemgrachtbuurt,55
+2021,buurten,AB08,Groenmarktkadebuurt,67
+2021,buurten,AB09,Marnixbuurt-Zuid,49
+2021,buurten,AB10,Elandsgrachtbuurt,49
+2021,buurten,AB11,Passeerdersgrachtbuurt,52
+2021,buurten,AC01,Langestraat e.o.,64
+2021,buurten,AC02,Leliegracht e.o.,63
+2021,buurten,AC03,Felix Meritisbuurt,62
+2021,buurten,AC04,Leidsegracht-Noord,63
+2021,buurten,AD02,Hemelrijk,52
+2021,buurten,AD03,Nieuwendijk-Noord,47
+2021,buurten,AD04,Spuistraat-Noord,58
+2021,buurten,AD05,Nieuwe Kerk e.o.,53
+2021,buurten,AD06,Spuistraat-Zuid,52
+2021,buurten,AD07,Begijnhofbuurt,49
+2021,buurten,AD08,Kalverdriehoek,54
+2021,buurten,AE01,Kop Zeedijk,49
+2021,buurten,AE02,Oude Kerk e.o.,48
+2021,buurten,AE03,Burgwallen-Oost,44
+2021,buurten,AE04,Nes e.o.,62
+2021,buurten,AE05,BG-terrein e.o.,59
+2021,buurten,AF01,Oosterdokseiland,58
+2021,buurten,AF02,Lastage,56
+2021,buurten,AF03,Scheepvaarthuisbuurt,66
+2021,buurten,AF04,Rapenburg,60
+2021,buurten,AF05,Nieuwmarkt,40
+2021,buurten,AF06,Uilenburg,55
+2021,buurten,AF07,Valkenburg,58
+2021,buurten,AF08,Zuiderkerkbuurt,50
+2021,buurten,AF09,Waterloopleinbuurt,50
+2021,buurten,AG01,Leidsegracht-Zuid,62
+2021,buurten,AG02,Geelvinckbuurt,56
+2021,buurten,AG03,Rembrandtplein e.o.,56
+2021,buurten,AG04,Spiegelbuurt,64
+2021,buurten,AG05,Vijzelstraatbuurt,66
+2021,buurten,AG06,Amstelveldbuurt,66
+2021,buurten,AH01,Leidsebuurt-Noordwest,57
+2021,buurten,AH02,Leidsebuurt-Noordoost,59
+2021,buurten,AH03,Weteringbuurt,64
+2021,buurten,AH04,Utrechtsebuurt-Zuid,59
+2021,buurten,AH05,Leidsebuurt-Zuidwest,55
+2021,buurten,AH06,Leidsebuurt-Zuidoost,54
+2021,buurten,AH07,Den Texbuurt,65
+2021,buurten,AH08,Frederikspleinbuurt,65
+2021,buurten,AJ01,Weesperbuurt,57
+2021,buurten,AJ02,Plantage,65
+2021,buurten,AJ03,Sarphatistrook,54
+2021,buurten,AJ04,Alexanderplein e.o.,66
+2021,buurten,AK01,Marine-Etablissement,50
+2021,buurten,AK02,Kattenburg,48
+2021,buurten,AK03,Wittenburg,35
+2021,buurten,AK04,Oostenburg,44
+2021,buurten,AK05,Czaar Peterbuurt,46
+2021,buurten,AK06,Het Funen,69
+2021,buurten,AK07,Kadijken,52
+2021,buurten,AK08,Kazernebuurt,47
+2021,buurten,BB03,Minervahaven-Noordoost,67
+2021,buurten,EA03,Woon- en Groengebied Sloterdijk,75
+2021,buurten,EB04,Spaarndammerbuurt-Noordwest,39
+2021,buurten,EB05,Spaarndammerbuurt-Midden,40
+2021,buurten,EB06,Spaarndammerbuurt-Zuidwest,42
+2021,buurten,EB07,Spaarndammerbuurt-Noordoost,34
+2021,buurten,EB08,Zeeheldenbuurt,39
+2021,buurten,EB10,Spaarndammerbuurt-Zuidoost,41
+2021,buurten,EC01,Houthavens-West,78
+2021,buurten,EC02,Houthavens-Oost,57
+2021,buurten,ED01,Kolenkitbuurt-Noord,28
+2021,buurten,ED02,Kolenkitbuurt-Zuid,39
+2021,buurten,ED03,Laan van Spartaan,53
+2021,buurten,ED04,Robert Scottbuurt-West,38
+2021,buurten,EE01,Bosleeuw,36
+2021,buurten,EE02,Gibraltarbuurt,36
+2021,buurten,EE03,Bedrijventerrein Landlust,61
+2021,buurten,EE04,Landlust-Noord,37
+2021,buurten,EE05,Erasmusparkbuurt-Oost,51
+2021,buurten,EE06,Landlust-Zuid,47
+2021,buurten,EF01,Robert Scottbuurt-Oost,46
+2021,buurten,EF02,Erasmusparkbuurt-West,55
+2021,buurten,EG01,Bedrijvencentrum Westerkwartier,38
+2021,buurten,EG02,GWL-terrein,56
+2021,buurten,EG04,Marcanti,45
+2021,buurten,EH01,Westerstaatsman,49
+2021,buurten,EH02,Fannius Scholtenbuurt,45
+2021,buurten,EH03,Staatsliedenbuurt-Noordoost,33
+2021,buurten,EH04,De Wittenbuurt-Noord,49
+2021,buurten,EH05,De Wittenbuurt-Zuid,34
+2021,buurten,EH06,Buyskade e.o.,56
+2021,buurten,EJ01,Frederik Hendrikbuurt-Noord,52
+2021,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,51
+2021,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,47
+2021,buurten,EK02,Orteliusbuurt-Noord,41
+2021,buurten,EK03,Jan Maijenbuurt,36
+2021,buurten,EK04,John Franklinbuurt,40
+2021,buurten,EL01,Pieter van der Doesbuurt,46
+2021,buurten,EL02,Trompbuurt,58
+2021,buurten,EL03,Geuzenhofbuurt,65
+2021,buurten,EM01,Orteliusbuurt-Midden,48
+2021,buurten,EM02,Balboaplein e.o.,43
+2021,buurten,EM03,Orteliusbuurt-Zuid,49
+2021,buurten,EM04,Columbusplein e.o.,38
+2021,buurten,EN01,Filips van Almondekwartier,58
+2021,buurten,EN02,Kortenaerkwartier,50
+2021,buurten,EN03,Van Brakelkwartier,36
+2021,buurten,EN04,De Wester Quartier,39
+2021,buurten,EP01,Bellamybuurt-Noord,45
+2021,buurten,EP02,Bellamybuurt-Zuid,54
+2021,buurten,EQ01,Da Costabuurt-Noord,56
+2021,buurten,ER01,Postjeskade e.o.,56
+2021,buurten,ER02,Paramariboplein e.o.,59
+2021,buurten,ES01,Lootsbuurt,44
+2021,buurten,ES02,Borgerbuurt,31
+2021,buurten,ES03,Da Costabuurt-Zuid,56
+2021,buurten,ET01,Cremerbuurt-West,61
+2021,buurten,ET02,Vondelparkbuurt-West,61
+2021,buurten,EU01,Cremerbuurt-Oost,65
+2021,buurten,EU02,WG-terrein,54
+2021,buurten,EU03,Helmersbuurt-Oost,67
+2021,buurten,EV01,Vondelparkbuurt-Midden,55
+2021,buurten,EV02,Vondelparkbuurt-Oost,61
+2021,buurten,FA08,Sloterdijk Stationskwartier,41
+2021,buurten,FB02,De Eendracht,34
+2021,buurten,FB03,Ruys de Beerenbrouckbuurt,20
+2021,buurten,FB04,Eendrachtspark,25
+2021,buurten,FB05,Van Tijenbuurt,30
+2021,buurten,FB06,Dudokbuurt,20
+2021,buurten,FB07,Bakemabuurt,23
+2021,buurten,FB08,Wegener Sleeswijkbuurt,14
+2021,buurten,FC01,Jan de Louterbuurt,23
+2021,buurten,FC02,Lodewijk van Deysselbuurt,14
+2021,buurten,FC03,Confuciusbuurt,23
+2021,buurten,FD01,Arondeusbuurt,20
+2021,buurten,FD02,Coronelbuurt,50
+2021,buurten,FD03,Meerwaldtbuurt,17
+2021,buurten,FD04,Dobbebuurt,20
+2021,buurten,FE01,Dichtersbuurt,13
+2021,buurten,FE02,Louis Couperusbuurt,20
+2021,buurten,FE03,Noordoever Sloterplas,44
+2021,buurten,FF01,Osdorper Bovenpolder,37
+2021,buurten,FF03,Bedrijvenpark Lutkemeer,43
+2021,buurten,FG01,Middelveldsche Akerpolder,32
+2021,buurten,FG02,De Aker-West,47
+2021,buurten,FG03,De Aker-Oost,50
+2021,buurten,FH02,Dijkgraafpleinbuurt,25
+2021,buurten,FJ01,Reimerswaal,17
+2021,buurten,FJ02,Botteskerkbuurt,21
+2021,buurten,FJ03,Zuidwestkwadrant-Noord,24
+2021,buurten,FJ04,Zuidwestkwadrant-Zuid,36
+2021,buurten,FK01,Wildeman,13
+2021,buurten,FK02,Meer en Oever,40
+2021,buurten,FK03,Osdorpplein e.o.,35
+2021,buurten,FK04,Calandlaan/Lelylaan,27
+2021,buurten,FK05,Osdorp-Zuidoost,36
+2021,buurten,FL01,Oostoever Sloterplas,52
+2021,buurten,FL02,Emanuel van Meterenbuurt,35
+2021,buurten,FL03,Jacob Geelbuurt,18
+2021,buurten,FM01,Lucas/Andreasziekenhuis e.o.,56
+2021,buurten,FM02,Overtoomse Veld-Noord,33
+2021,buurten,FM03,Rembrandtpark-Noord,72
+2021,buurten,FM04,Overtoomse Veld-Zuid,42
+2021,buurten,FM05,Rembrandtpark-Zuid,65
+2021,buurten,FM06,Johan Jongkindbuurt,10
+2021,buurten,FN01,Louis Crispijnbuurt,30
+2021,buurten,FN02,Jacques Veltmanbuurt,41
+2021,buurten,FN03,Medisch Centrum Slotervaart,45
+2021,buurten,FN04,Staalmanbuurt,31
+2021,buurten,FP01,Schipluidenbuurt,77
+2021,buurten,FP02,Koningin Wilhelminaplein,69
+2021,buurten,FP03,Andreasterrein,58
+2021,buurten,FP04,Delflandpleinbuurt-West,42
+2021,buurten,FP05,Delflandpleinbuurt-Oost,32
+2021,buurten,FP06,Riekerhaven,25
+2021,buurten,FQ01,Dorp Sloten,52
+2021,buurten,FQ02,Nieuw-Sloten-Noordwest,46
+2021,buurten,FQ03,Nieuw-Sloten-Noordoost,42
+2021,buurten,FQ04,Nieuw-Sloten-Zuidwest,61
+2021,buurten,FQ05,Belgiëplein e.o.,37
+2021,buurten,FQ06,Nieuw-Sloten-Zuidoost,42
+2021,buurten,FQ07,Sloterweg e.o.,55
+2021,buurten,FQ08,Park Haagseweg,64
+2021,buurten,FQ09,Riekerpolder,65
+2021,buurten,FQ10,Nieuwe Meer,16
+2021,buurten,KA01,Westlandgrachtbuurt,60
+2021,buurten,KA02,Surinamepleinbuurt,61
+2021,buurten,KA03,Legmeerpleinbuurt,61
+2021,buurten,KA04,Aalsmeerwegbuurt-West,65
+2021,buurten,KA05,Aalsmeerwegbuurt-Oost,60
+2021,buurten,KA06,Bedrijventerrein Schinkel,50
+2021,buurten,KB01,Schinkelbuurt-Noord,59
+2021,buurten,KB02,Schinkelbuurt-Zuid,43
+2021,buurten,KC02,Willemsparkbuurt-Noord,70
+2021,buurten,KC03,Valeriusbuurt-West,68
+2021,buurten,KC04,Valeriusbuurt-Oost,72
+2021,buurten,KD02,Cornelis Schuytbuurt,73
+2021,buurten,KD03,Concertgebouwbuurt,69
+2021,buurten,KD04,P.C. Hooftbuurt,64
+2021,buurten,KD06,Banpleinbuurt,75
+2021,buurten,KD07,Hondecoeterbuurt,69
+2021,buurten,KD08,Johannes Vermeerbuurt,68
+2021,buurten,KD09,Duivelseiland,65
+2021,buurten,KD10,Harmoniehofbuurt,58
+2021,buurten,KE01,Frans Halsbuurt,57
+2021,buurten,KE02,Gerard Doubuurt,50
+2021,buurten,KE03,Hercules Seghersbuurt,50
+2021,buurten,KE04,Sarphatiparkbuurt,55
+2021,buurten,KE05,Hemonybuurt,63
+2021,buurten,KF01,Cornelis Troostbuurt,55
+2021,buurten,KF02,Lizzy Ansinghbuurt,50
+2021,buurten,KF03,Van der Helstpleinbuurt,57
+2021,buurten,KF04,Willibrordusbuurt,49
+2021,buurten,KG01,BurgemeesterTellegenbuurt-West,34
+2021,buurten,KG02,Burgemeester Tellegenbuurt-Oost,38
+2021,buurten,KG03,Diamantbuurt,34
+2021,buurten,KH01,Bertelmanpleinbuurt,36
+2021,buurten,KH02,Olympisch Stadion e.o.,57
+2021,buurten,KH03,Marathonbuurt-West,30
+2021,buurten,KH04,Marathonbuurt-Oost,37
+2021,buurten,KH05,Van Tuyllbuurt,60
+2021,buurten,KH06,IJsbaanpad e.o.,71
+2021,buurten,KJ01,Hiltonbuurt,71
+2021,buurten,KJ02,Minervabuurt-Noord,73
+2021,buurten,KJ03,Minervabuurt-Midden,71
+2021,buurten,KJ04,Minervabuurt-Zuid,72
+2021,buurten,KJ05,Beethovenbuurt,70
+2021,buurten,KJ06,Diepenbrockbuurt,78
+2021,buurten,KK01,Wielingenbuurt,68
+2021,buurten,KK02,Scheldebuurt-West,62
+2021,buurten,KK03,Scheldebuurt-Midden,67
+2021,buurten,KK04,Scheldebuurt-Oost,66
+2021,buurten,KK05,Veluwebuurt,49
+2021,buurten,KK06,Kop Zuidas,78
+2021,buurten,KL01,IJselbuurt-West,47
+2021,buurten,KL02,IJselbuurt-Oost,52
+2021,buurten,KM01,Kromme Mijdrechtbuurt,49
+2021,buurten,KM02,Rijnbuurt-West,26
+2021,buurten,KM03,Rijnbuurt-Midden,59
+2021,buurten,KM04,Rijnbuurt-Oost,61
+2021,buurten,KN01,Prinses Irenebuurt,74
+2021,buurten,KP01,Zuidas-Noord,74
+2021,buurten,KP03,VU-kwartier,50
+2021,buurten,KP04,Zuidas-Zuid,68
+2021,buurten,KP05,Vivaldi,83
+2021,buurten,KQ01,Amsterdamse Bos,38
+2021,buurten,KQ03,Buitenveldert-West-Midden,60
+2021,buurten,KQ04,Gelderlandpleinbuurt,50
+2021,buurten,KQ05,Buitenveldert-Zuidwest,52
+2021,buurten,KQ06,Buitenveldert-Zuid-Midden,53
+2021,buurten,KR01,De Klenckebuurt,49
+2021,buurten,KR02,Buitenveldert-Oost-Midden,39
+2021,buurten,KR03,Buitenveldert-Zuidoost,52
+2021,buurten,MA01,Java-eiland,66
+2021,buurten,MA02,KNSM-eiland,57
+2021,buurten,MA03,Oostelijke Handelskade,61
+2021,buurten,MA04,Rietlanden,59
+2021,buurten,MA05,Sporenburg,70
+2021,buurten,MA06,Borneo,65
+2021,buurten,MA07,Entrepot-Noordwest,43
+2021,buurten,MA09,Architectenbuurt,49
+2021,buurten,MA10,Cruquiusbuurt,68
+2021,buurten,MA11,Bedrijvengebied Zeeburgerkade,55
+2021,buurten,MB01,Weesperzijde-Noord,69
+2021,buurten,MB02,Weesperzijde-Midden/Zuid,62
+2021,buurten,MB03,Parooldriehoek,46
+2021,buurten,MC01,Oosterparkbuurt-Noordwest,48
+2021,buurten,MC02,Oosterpark,30
+2021,buurten,MC03,Oosterparkbuurt-Zuidwest,38
+2021,buurten,MC04,Oosterparkbuurt-Zuidoost,52
+2021,buurten,MD01,Transvaalbuurt-West,40
+2021,buurten,MD02,Transvaalbuurt-Oost,41
+2021,buurten,ME01,Dapperbuurt-Noord,40
+2021,buurten,ME02,Dapperbuurt-Zuid,43
+2021,buurten,ME03,Oostpoort,53
+2021,buurten,MF01,Timorpleinbuurt-Noord,50
+2021,buurten,MF02,Timorpleinbuurt-Zuid,47
+2021,buurten,MF03,Ambonpleinbuurt,30
+2021,buurten,MG01,Makassarpleinbuurt,31
+2021,buurten,MG02,Zeeburgerdijk-Oost,55
+2021,buurten,MG03,Sumatraplantsoenbuurt,33
+2021,buurten,MH02,Sportheldenbuurt,59
+2021,buurten,MH04,Baaibuurt-West,70
+2021,buurten,MH05,Baaibuurt-Oost,79
+2021,buurten,MH06,Bovendiep/Diemerpark,49
+2021,buurten,MJ01,Steigereiland-Zuid,61
+2021,buurten,MJ02,Steigereiland-Noord,53
+2021,buurten,MJ03,Rieteilanden-West,71
+2021,buurten,MJ04,Joris Ivenspleinbuurt,49
+2021,buurten,MJ05,Ed Pelsterparkbuurt,53
+2021,buurten,MK04,Centrumeiland,85
+2021,buurten,ML01,Havenkwartier IJburg,34
+2021,buurten,ML02,Theo van Goghparkbuurt,59
+2021,buurten,ML03,Rieteiland-Oost,90
+2021,buurten,MM01,Van der Kunbuurt,24
+2021,buurten,MM02,De Eenhoorn,57
+2021,buurten,MM03,Don Bosco,59
+2021,buurten,MM04,Julianapark,71
+2021,buurten,MM06,Tuindorp Amstelstation,14
+2021,buurten,MM07,De Wetbuurt,47
+2021,buurten,MM08,Tuindorp Frankendael,40
+2021,buurten,MN01,Linnaeusparkbuurt,70
+2021,buurten,MN02,Middenmeer-Noord,67
+2021,buurten,MN03,Middenmeer-Zuid,68
+2021,buurten,MN04,Science Park-Noord,81
+2021,buurten,MN05,Science Park-Zuid,40
+2021,buurten,MN06,Sportpark Middenmeer-Zuid,53
+2021,buurten,MN07,Sportpark Middenmeer-Noord,34
+2021,buurten,MN08,Park de Meer,58
+2021,buurten,MP03,Betondorp,28
+2021,buurten,MQ01,De Omval,72
+2021,buurten,MQ03,Amstelglorie,52
+2021,buurten,MQ04,Amstelkwartier-West,78
+2021,buurten,MQ05,Amstelkwartier-Noord,78
+2021,buurten,MQ07,Weespertrekvaart,69
+2021,buurten,NA01,Noorder IJplas,41
+2021,buurten,NA02,Melkweg/Oostzanerwerf,25
+2021,buurten,NA03,Walvisbuurt,39
+2021,buurten,NA04,Twiske-West,45
+2021,buurten,NA05,Oostzanerdijk,62
+2021,buurten,NA06,Circus/Kermisbuurt,28
+2021,buurten,NA07,Molenwijk,14
+2021,buurten,NB03,NDSM terrein,70
+2021,buurten,NB04,Buiksloterham-Zuid,52
+2021,buurten,NB05,Buiksloterham-Noord,78
+2021,buurten,NB06,Klaprozenbuurt,35
+2021,buurten,NB07,Overhoeks,61
+2021,buurten,NC01,Tuindorp Oostzaan-West,21
+2021,buurten,NC02,Tuindorp Oostzaan-Oost,26
+2021,buurten,NC03,Terrasdorp,24
+2021,buurten,NC04,De Bongerd,54
+2021,buurten,ND01,Twiske-Oost,30
+2021,buurten,ND02,Kadoelen,57
+2021,buurten,NE01,Banne-Noordwest,16
+2021,buurten,NE02,Banne-Noordoost,21
+2021,buurten,NE03,Banne-Zuidwest,22
+2021,buurten,NE04,Banne-Zuidoost,35
+2021,buurten,NE05,Buiksloterbreek,68
+2021,buurten,NE06,Marjoleinterrein,48
+2021,buurten,NF01,Buiksloterdijk-West,77
+2021,buurten,NF02,Buiksloterdijk-Oost,82
+2021,buurten,NF03,Nieuwendammerdijk-West,74
+2021,buurten,NF04,Nieuwendammerdijk-Oost,78
+2021,buurten,NG01,Elzenhagen-Noord,61
+2021,buurten,NG02,Elzenhagen-Zuid,30
+2021,buurten,NG03,Nintemanterrein,84
+2021,buurten,NH01,Buikslotermeer-Noord,42
+2021,buurten,NH02,De Kleine Wereld,14
+2021,buurten,NH03,Loenermark,30
+2021,buurten,NH04,Buikslotermeerplein,24
+2021,buurten,NH05,Plan van Gool,25
+2021,buurten,NH06,Rode Kruisbuurt,60
+2021,buurten,NJ01,Markengouw-Noord,36
+2021,buurten,NJ02,Markengouw-Midden,23
+2021,buurten,NJ03,Markengouw-Zuid,23
+2021,buurten,NJ04,Werengouw-Noord,46
+2021,buurten,NJ05,Werengouw-Midden,23
+2021,buurten,NJ06,Werengouw-Zuid,30
+2021,buurten,NK01,Bloemenbuurt-Noord,27
+2021,buurten,NK02,Bloemenbuurt-Zuid,23
+2021,buurten,NK03,Van der Pekbuurt,22
+2021,buurten,NL01,Vogelbuurt-Noord,29
+2021,buurten,NL02,Vliegenbos,68
+2021,buurten,NL03,Vogelbuurt-Zuid,26
+2021,buurten,NL04,IJplein e.o.,27
+2021,buurten,NM01,Blauwe Zand,23
+2021,buurten,NN01,Tuindorp Nieuwendam-West,28
+2021,buurten,NN02,Tuindorp Nieuwendam-Oost,29
+2021,buurten,NP01,Hamerstraatkwartier-West,43
+2021,buurten,NQ03,Zunderdorp,51
+2021,buurten,NQ04,Schellingwoude-West,70
+2021,buurten,NQ05,Schellingwoude-Oost,72
+2021,buurten,NQ08,Holysloot,55
+2021,buurten,NQ09,Ransdorp,61
+2021,buurten,NQ10,Durgerdam,61
+2021,buurten,SA01,Landelijk gebied Driemond,75
+2021,buurten,SA02,Dorp Driemond,39
+2021,buurten,TA03,Amstel III deel A/B-Noord,57
+2021,buurten,TA05,Amstel III deel A/B-Zuid,83
+2021,buurten,TA07,Hoge Dijk,21
+2021,buurten,TB01,Venserpolder-West,20
+2021,buurten,TB02,Venserpolder-Oost,24
+2021,buurten,TC01,D-buurt,60
+2021,buurten,TC02,F-buurt,32
+2021,buurten,TC03,Amsterdamse Poort,16
+2021,buurten,TC04,Vogeltjeswei,32
+2021,buurten,TD01,Hoptille,30
+2021,buurten,TD02,Rechte H-buurt,14
+2021,buurten,TD03,Hakfort/Huigenbos,16
+2021,buurten,TD04,Huntum,50
+2021,buurten,TE01,E-buurt,45
+2021,buurten,TE02,G-buurt-West,28
+2021,buurten,TE03,G-buurt-Noord,7
+2021,buurten,TF01,G-buurt-Oost,45
+2021,buurten,TF02,Grunder/Koningshoef,32
+2021,buurten,TF03,Kantershof,26
+2021,buurten,TG01,Bijlmermuseum-Noord,9
+2021,buurten,TG02,Bijlmermuseum-Zuid,19
+2021,buurten,TG03,De Kameleon e.o.,19
+2021,buurten,TH01,Gooise Kant,45
+2021,buurten,TH02,Kortvoort,14
+2021,buurten,TH03,Kelbergen,17
+2021,buurten,TH04,K-buurt-Zuidwest,28
+2021,buurten,TH05,K-buurt-Zuidoost,36
+2021,buurten,TJ01,Holendrecht-West,9
+2021,buurten,TJ02,Holendrecht-Oost,35
+2021,buurten,TJ03,Holendrecht-Zuid,13
+2021,buurten,TK01,L-buurt,36
+2021,buurten,TL01,Reigersbos 1,22
+2021,buurten,TL02,Reigersbos 2,21
+2021,buurten,TL03,Reigersbos 3,23
+2021,buurten,TL04,Reigersbos 4,31
+2021,buurten,TM01,Gein 1,18
+2021,buurten,TM02,Gein 2,18
+2021,buurten,TM03,Gein 3,45
+2021,buurten,TM04,Gein 4,27
+2020,buurten,AA01,Planciusbuurt-Noord,40
+2020,buurten,AA02,Westelijke eilanden,49
+2020,buurten,AA03,Westerdokseiland,56
+2020,buurten,AA04,Planciusbuurt-Zuid,28
+2020,buurten,AA05,Haarlemmerbuurt-West,45
+2020,buurten,AA06,Haarlemmerbuurt-Oost,51
+2020,buurten,AB01,Marnixbuurt-Noord,40
+2020,buurten,AB02,Driehoekbuurt,50
+2020,buurten,AB03,Anjeliersbuurt-Noord,51
+2020,buurten,AB04,Zaagpoortbuurt,38
+2020,buurten,AB05,Anjeliersbuurt-Zuid,47
+2020,buurten,AB06,Marnixbuurt-Midden,55
+2020,buurten,AB07,Bloemgrachtbuurt,53
+2020,buurten,AB08,Groenmarktkadebuurt,63
+2020,buurten,AB09,Marnixbuurt-Zuid,48
+2020,buurten,AB10,Elandsgrachtbuurt,48
+2020,buurten,AB11,Passeerdersgrachtbuurt,52
+2020,buurten,AC01,Langestraat e.o.,62
+2020,buurten,AC02,Leliegracht e.o.,58
+2020,buurten,AC03,Felix Meritisbuurt,61
+2020,buurten,AC04,Leidsegracht-Noord,66
+2020,buurten,AD02,Hemelrijk,49
+2020,buurten,AD03,Nieuwendijk-Noord,49
+2020,buurten,AD04,Spuistraat-Noord,54
+2020,buurten,AD05,Nieuwe Kerk e.o.,52
+2020,buurten,AD06,Spuistraat-Zuid,54
+2020,buurten,AD07,Begijnhofbuurt,47
+2020,buurten,AD08,Kalverdriehoek,60
+2020,buurten,AE01,Kop Zeedijk,47
+2020,buurten,AE02,Oude Kerk e.o.,46
+2020,buurten,AE03,Burgwallen-Oost,43
+2020,buurten,AE04,Nes e.o.,60
+2020,buurten,AE05,BG-terrein e.o.,56
+2020,buurten,AF01,Oosterdokseiland,55
+2020,buurten,AF02,Lastage,55
+2020,buurten,AF03,Scheepvaarthuisbuurt,65
+2020,buurten,AF04,Rapenburg,53
+2020,buurten,AF05,Nieuwmarkt,39
+2020,buurten,AF06,Uilenburg,54
+2020,buurten,AF07,Valkenburg,57
+2020,buurten,AF08,Zuiderkerkbuurt,48
+2020,buurten,AF09,Waterloopleinbuurt,48
+2020,buurten,AG01,Leidsegracht-Zuid,57
+2020,buurten,AG04,Spiegelbuurt,64
+2020,buurten,AG06,Amstelveldbuurt,63
+2020,buurten,AH01,Leidsebuurt-Noordwest,58
+2020,buurten,AH02,Leidsebuurt-Noordoost,57
+2020,buurten,AH03,Weteringbuurt,63
+2020,buurten,AH04,Utrechtsebuurt-Zuid,59
+2020,buurten,AH05,Leidsebuurt-Zuidwest,44
+2020,buurten,AH06,Leidsebuurt-Zuidoost,57
+2020,buurten,AH07,Den Texbuurt,61
+2020,buurten,AH08,Frederikspleinbuurt,65
+2020,buurten,AJ01,Weesperbuurt,56
+2020,buurten,AJ02,Plantage,60
+2020,buurten,AJ03,Sarphatistrook,48
+2020,buurten,AJ04,Alexanderplein e.o.,66
+2020,buurten,AK01,Marine-Etablissement,42
+2020,buurten,AK02,Kattenburg,46
+2020,buurten,AK03,Wittenburg,37
+2020,buurten,AK04,Oostenburg,44
+2020,buurten,AK05,Czaar Peterbuurt,45
+2020,buurten,AK06,Het Funen,65
+2020,buurten,AK07,Kadijken,51
+2020,buurten,AK08,Kazernebuurt,45
+2020,buurten,EA03,Woon- en Groengebied Sloterdijk,73
+2020,buurten,EB04,Spaarndammerbuurt-Noordwest,38
+2020,buurten,EB05,Spaarndammerbuurt-Midden,41
+2020,buurten,EB06,Spaarndammerbuurt-Zuidwest,41
+2020,buurten,EB07,Spaarndammerbuurt-Noordoost,35
+2020,buurten,EB08,Zeeheldenbuurt,39
+2020,buurten,EB10,Spaarndammerbuurt-Zuidoost,40
+2020,buurten,EC01,Houthavens-West,79
+2020,buurten,EC02,Houthavens-Oost,56
+2020,buurten,ED01,Kolenkitbuurt-Noord,22
+2020,buurten,ED02,Kolenkitbuurt-Zuid,38
+2020,buurten,ED03,Laan van Spartaan,51
+2020,buurten,ED04,Robert Scottbuurt-West,37
+2020,buurten,EE01,Bosleeuw,35
+2020,buurten,EE02,Gibraltarbuurt,35
+2020,buurten,EE03,Bedrijventerrein Landlust,62
+2020,buurten,EE04,Landlust-Noord,35
+2020,buurten,EE05,Erasmusparkbuurt-Oost,50
+2020,buurten,EE06,Landlust-Zuid,44
+2020,buurten,EF01,Robert Scottbuurt-Oost,44
+2020,buurten,EF02,Erasmusparkbuurt-West,54
+2020,buurten,EG01,Bedrijvencentrum Westerkwartier,39
+2020,buurten,EG02,GWL-terrein,54
+2020,buurten,EG04,Marcanti,45
+2020,buurten,EH01,Westerstaatsman,49
+2020,buurten,EH02,Fannius Scholtenbuurt,46
+2020,buurten,EH03,Staatsliedenbuurt-Noordoost,33
+2020,buurten,EH04,De Wittenbuurt-Noord,48
+2020,buurten,EH05,De Wittenbuurt-Zuid,35
+2020,buurten,EH06,Buyskade e.o.,57
+2020,buurten,EJ01,Frederik Hendrikbuurt-Noord,51
+2020,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,50
+2020,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,46
+2020,buurten,EK02,Orteliusbuurt-Noord,39
+2020,buurten,EK03,Jan Maijenbuurt,36
+2020,buurten,EK04,John Franklinbuurt,38
+2020,buurten,EL01,Pieter van der Doesbuurt,44
+2020,buurten,EL02,Trompbuurt,56
+2020,buurten,EL03,Geuzenhofbuurt,64
+2020,buurten,EM01,Orteliusbuurt-Midden,46
+2020,buurten,EM02,Balboaplein e.o.,42
+2020,buurten,EM03,Orteliusbuurt-Zuid,45
+2020,buurten,EM04,Columbusplein e.o.,36
+2020,buurten,EN01,Filips van Almondekwartier,56
+2020,buurten,EN02,Kortenaerkwartier,47
+2020,buurten,EN03,Van Brakelkwartier,35
+2020,buurten,EN04,De Wester Quartier,37
+2020,buurten,EP01,Bellamybuurt-Noord,44
+2020,buurten,EP02,Bellamybuurt-Zuid,53
+2020,buurten,EQ01,Da Costabuurt-Noord,56
+2020,buurten,ER01,Postjeskade e.o.,54
+2020,buurten,ER02,Paramariboplein e.o.,58
+2020,buurten,ES01,Lootsbuurt,42
+2020,buurten,ES02,Borgerbuurt,30
+2020,buurten,ES03,Da Costabuurt-Zuid,52
+2020,buurten,ET01,Cremerbuurt-West,59
+2020,buurten,ET02,Vondelparkbuurt-West,63
+2020,buurten,EU01,Cremerbuurt-Oost,64
+2020,buurten,EU02,WG-terrein,54
+2020,buurten,EU03,Helmersbuurt-Oost,66
+2020,buurten,EV01,Vondelparkbuurt-Midden,52
+2020,buurten,EV02,Vondelparkbuurt-Oost,61
+2020,buurten,FA08,Sloterdijk Stationskwartier,47
+2020,buurten,FB02,De Eendracht,32
+2020,buurten,FB03,Ruys de Beerenbrouckbuurt,20
+2020,buurten,FB04,Eendrachtspark,26
+2020,buurten,FB05,Van Tijenbuurt,29
+2020,buurten,FC01,Jan de Louterbuurt,23
+2020,buurten,FC02,Lodewijk van Deysselbuurt,13
+2020,buurten,FC03,Confuciusbuurt,23
+2020,buurten,FD04,Dobbebuurt,20
+2020,buurten,FE03,Noordoever Sloterplas,42
+2020,buurten,FE04,Sloterpark,61
+2020,buurten,FF01,Osdorper Bovenpolder,39
+2020,buurten,FF03,Bedrijvenpark Lutkemeer,46
+2020,buurten,FG01,Middelveldsche Akerpolder,31
+2020,buurten,FG02,De Aker-West,45
+2020,buurten,FG03,De Aker-Oost,49
+2020,buurten,FH02,Dijkgraafpleinbuurt,26
+2020,buurten,FJ01,Reimerswaal,15
+2020,buurten,FJ02,Botteskerkbuurt,22
+2020,buurten,FJ03,Zuidwestkwadrant-Noord,24
+2020,buurten,FJ04,Zuidwestkwadrant-Zuid,35
+2020,buurten,FK01,Wildeman,12
+2020,buurten,FK02,Meer en Oever,40
+2020,buurten,FK03,Osdorpplein e.o.,28
+2020,buurten,FK04,Calandlaan/Lelylaan,25
+2020,buurten,FK05,Osdorp-Zuidoost,35
+2020,buurten,FL01,Oostoever Sloterplas,51
+2020,buurten,FL02,Emanuel van Meterenbuurt,36
+2020,buurten,FL03,Jacob Geelbuurt,16
+2020,buurten,FM01,Lucas/Andreasziekenhuis e.o.,59
+2020,buurten,FM02,Overtoomse Veld-Noord,32
+2020,buurten,FM03,Rembrandtpark-Noord,68
+2020,buurten,FM04,Overtoomse Veld-Zuid,41
+2020,buurten,FM05,Rembrandtpark-Zuid,66
+2020,buurten,FM06,Johan Jongkindbuurt,9
+2020,buurten,FN01,Louis Crispijnbuurt,28
+2020,buurten,FN02,Jacques Veltmanbuurt,39
+2020,buurten,FN03,Medisch Centrum Slotervaart,46
+2020,buurten,FN04,Staalmanbuurt,30
+2020,buurten,FP01,Schipluidenbuurt,77
+2020,buurten,FP02,Koningin Wilhelminaplein,65
+2020,buurten,FP03,Andreasterrein,56
+2020,buurten,FP04,Delflandpleinbuurt-West,40
+2020,buurten,FP05,Delflandpleinbuurt-Oost,31
+2020,buurten,FP06,Riekerhaven,26
+2020,buurten,FQ01,Dorp Sloten,50
+2020,buurten,FQ02,Nieuw-Sloten-Noordwest,45
+2020,buurten,FQ03,Nieuw-Sloten-Noordoost,43
+2020,buurten,FQ04,Nieuw-Sloten-Zuidwest,58
+2020,buurten,FQ05,Belgiëplein e.o.,35
+2020,buurten,FQ06,Nieuw-Sloten-Zuidoost,42
+2020,buurten,FQ07,Sloterweg e.o.,58
+2020,buurten,FQ08,Park Haagseweg,64
+2020,buurten,FQ09,Riekerpolder,51
+2020,buurten,FQ10,Nieuwe Meer,17
+2020,buurten,KA01,Westlandgrachtbuurt,60
+2020,buurten,KA02,Surinamepleinbuurt,61
+2020,buurten,KA03,Legmeerpleinbuurt,61
+2020,buurten,KA04,Aalsmeerwegbuurt-West,63
+2020,buurten,KA05,Aalsmeerwegbuurt-Oost,58
+2020,buurten,KA06,Bedrijventerrein Schinkel,43
+2020,buurten,KB01,Schinkelbuurt-Noord,58
+2020,buurten,KB02,Schinkelbuurt-Zuid,42
+2020,buurten,KC02,Willemsparkbuurt-Noord,68
+2020,buurten,KC03,Valeriusbuurt-West,67
+2020,buurten,KC04,Valeriusbuurt-Oost,70
+2020,buurten,KD02,Cornelis Schuytbuurt,69
+2020,buurten,KD03,Concertgebouwbuurt,70
+2020,buurten,KD04,P.C. Hooftbuurt,59
+2020,buurten,KD06,Banpleinbuurt,74
+2020,buurten,KD07,Hondecoeterbuurt,68
+2020,buurten,KD08,Johannes Vermeerbuurt,68
+2020,buurten,KD09,Duivelseiland,64
+2020,buurten,KD10,Harmoniehofbuurt,57
+2020,buurten,KE01,Frans Halsbuurt,56
+2020,buurten,KE02,Gerard Doubuurt,48
+2020,buurten,KE03,Hercules Seghersbuurt,49
+2020,buurten,KE04,Sarphatiparkbuurt,53
+2020,buurten,KE05,Hemonybuurt,61
+2020,buurten,KF01,Cornelis Troostbuurt,53
+2020,buurten,KF02,Lizzy Ansinghbuurt,48
+2020,buurten,KF03,Van der Helstpleinbuurt,56
+2020,buurten,KF04,Willibrordusbuurt,47
+2020,buurten,KG01,BurgemeesterTellegenbuurt-West,32
+2020,buurten,KG02,Burgemeester Tellegenbuurt-Oost,36
+2020,buurten,KG03,Diamantbuurt,33
+2020,buurten,KH01,Bertelmanpleinbuurt,34
+2020,buurten,KH02,Olympisch Stadion e.o.,57
+2020,buurten,KH03,Marathonbuurt-West,30
+2020,buurten,KH04,Marathonbuurt-Oost,38
+2020,buurten,KH05,Van Tuyllbuurt,58
+2020,buurten,KH06,IJsbaanpad e.o.,72
+2020,buurten,KJ01,Hiltonbuurt,66
+2020,buurten,KJ02,Minervabuurt-Noord,71
+2020,buurten,KJ03,Minervabuurt-Midden,71
+2020,buurten,KJ04,Minervabuurt-Zuid,71
+2020,buurten,KJ05,Beethovenbuurt,69
+2020,buurten,KJ06,Diepenbrockbuurt,77
+2020,buurten,KK01,Wielingenbuurt,67
+2020,buurten,KK02,Scheldebuurt-West,61
+2020,buurten,KK03,Scheldebuurt-Midden,67
+2020,buurten,KK04,Scheldebuurt-Oost,66
+2020,buurten,KK05,Veluwebuurt,48
+2020,buurten,KK06,Kop Zuidas,79
+2020,buurten,KL01,IJselbuurt-West,47
+2020,buurten,KL02,IJselbuurt-Oost,50
+2020,buurten,KM01,Kromme Mijdrechtbuurt,50
+2020,buurten,KM02,Rijnbuurt-West,26
+2020,buurten,KM03,Rijnbuurt-Midden,56
+2020,buurten,KM04,Rijnbuurt-Oost,59
+2020,buurten,KN01,Prinses Irenebuurt,74
+2020,buurten,KP01,Zuidas-Noord,71
+2020,buurten,KP03,VU-kwartier,45
+2020,buurten,KP04,Zuidas-Zuid,66
+2020,buurten,KP05,Vivaldi,82
+2020,buurten,KQ01,Amsterdamse Bos,40
+2020,buurten,KQ03,Buitenveldert-West-Midden,61
+2020,buurten,KQ04,Gelderlandpleinbuurt,49
+2020,buurten,KQ05,Buitenveldert-Zuidwest,52
+2020,buurten,KQ06,Buitenveldert-Zuid-Midden,52
+2020,buurten,KR01,De Klenckebuurt,50
+2020,buurten,KR02,Buitenveldert-Oost-Midden,39
+2020,buurten,KR03,Buitenveldert-Zuidoost,50
+2020,buurten,MA01,Java-eiland,65
+2020,buurten,MA02,KNSM-eiland,57
+2020,buurten,MA03,Oostelijke Handelskade,60
+2020,buurten,MA04,Rietlanden,59
+2020,buurten,MA05,Sporenburg,69
+2020,buurten,MA06,Borneo,64
+2020,buurten,MA07,Entrepot-Noordwest,42
+2020,buurten,MA09,Architectenbuurt,48
+2020,buurten,MA10,Cruquiusbuurt,70
+2020,buurten,MA11,Bedrijvengebied Zeeburgerkade,51
+2020,buurten,MB01,Weesperzijde-Noord,69
+2020,buurten,MB02,Weesperzijde-Midden/Zuid,60
+2020,buurten,MB03,Parooldriehoek,41
+2020,buurten,MC01,Oosterparkbuurt-Noordwest,47
+2020,buurten,MC02,Oosterpark,34
+2020,buurten,MC03,Oosterparkbuurt-Zuidwest,37
+2020,buurten,MC04,Oosterparkbuurt-Zuidoost,49
+2020,buurten,MD01,Transvaalbuurt-West,37
+2020,buurten,MD02,Transvaalbuurt-Oost,41
+2020,buurten,ME01,Dapperbuurt-Noord,41
+2020,buurten,ME02,Dapperbuurt-Zuid,42
+2020,buurten,ME03,Oostpoort,53
+2020,buurten,MF01,Timorpleinbuurt-Noord,51
+2020,buurten,MF02,Timorpleinbuurt-Zuid,46
+2020,buurten,MF03,Ambonpleinbuurt,28
+2020,buurten,MG01,Makassarpleinbuurt,30
+2020,buurten,MG02,Zeeburgerdijk-Oost,57
+2020,buurten,MG03,Sumatraplantsoenbuurt,31
+2020,buurten,MH02,Sportheldenbuurt,60
+2020,buurten,MH04,Baaibuurt-West,68
+2020,buurten,MH05,Baaibuurt-Oost,61
+2020,buurten,MH06,Bovendiep/Diemerpark,52
+2020,buurten,MJ01,Steigereiland-Zuid,61
+2020,buurten,MJ02,Steigereiland-Noord,53
+2020,buurten,MJ03,Rieteilanden-West,71
+2020,buurten,MJ04,Joris Ivenspleinbuurt,49
+2020,buurten,MJ05,Ed Pelsterparkbuurt,53
+2020,buurten,ML01,Havenkwartier IJburg,33
+2020,buurten,ML02,Theo van Goghparkbuurt,59
+2020,buurten,ML03,Rieteiland-Oost,87
+2020,buurten,MM01,Van der Kunbuurt,26
+2020,buurten,MM02,De Eenhoorn,54
+2020,buurten,MM03,Don Bosco,61
+2020,buurten,MM04,Julianapark,69
+2020,buurten,MM06,Tuindorp Amstelstation,15
+2020,buurten,MM07,De Wetbuurt,45
+2020,buurten,MM08,Tuindorp Frankendael,35
+2020,buurten,MN01,Linnaeusparkbuurt,68
+2020,buurten,MN02,Middenmeer-Noord,66
+2020,buurten,MN03,Middenmeer-Zuid,67
+2020,buurten,MN04,Science Park-Noord,79
+2020,buurten,MN05,Science Park-Zuid,41
+2020,buurten,MN06,Sportpark Middenmeer-Zuid,51
+2020,buurten,MN07,Sportpark Middenmeer-Noord,35
+2020,buurten,MN08,Park de Meer,58
+2020,buurten,MP03,Betondorp,27
+2020,buurten,MQ01,De Omval,75
+2020,buurten,MQ03,Amstelglorie,49
+2020,buurten,MQ04,Amstelkwartier-West,77
+2020,buurten,MQ05,Amstelkwartier-Noord,76
+2020,buurten,MQ07,Weespertrekvaart,65
+2020,buurten,NA01,Noorder IJplas,42
+2020,buurten,NA04,Twiske-West,45
+2020,buurten,NA06,Circus/Kermisbuurt,31
+2020,buurten,NA07,Molenwijk,14
+2020,buurten,NB03,NDSM terrein,74
+2020,buurten,NB04,Buiksloterham-Zuid,65
+2020,buurten,NB07,Overhoeks,63
+2020,buurten,NC01,Tuindorp Oostzaan-West,22
+2020,buurten,NC02,Tuindorp Oostzaan-Oost,26
+2020,buurten,NC03,Terrasdorp,22
+2020,buurten,NC04,De Bongerd,53
+2020,buurten,ND01,Twiske-Oost,31
+2020,buurten,ND02,Kadoelen,54
+2020,buurten,NE01,Banne-Noordwest,15
+2020,buurten,NE02,Banne-Noordoost,20
+2020,buurten,NE03,Banne-Zuidwest,21
+2020,buurten,NE04,Banne-Zuidoost,33
+2020,buurten,NE05,Buiksloterbreek,66
+2020,buurten,NE06,Marjoleinterrein,47
+2020,buurten,NF01,Buiksloterdijk-West,71
+2020,buurten,NF02,Buiksloterdijk-Oost,75
+2020,buurten,NF03,Nieuwendammerdijk-West,72
+2020,buurten,NF04,Nieuwendammerdijk-Oost,73
+2020,buurten,NG01,Elzenhagen-Noord,61
+2020,buurten,NG02,Elzenhagen-Zuid,29
+2020,buurten,NG03,Nintemanterrein,79
+2020,buurten,NH01,Buikslotermeer-Noord,41
+2020,buurten,NH02,De Kleine Wereld,14
+2020,buurten,NH03,Loenermark,26
+2020,buurten,NH04,Buikslotermeerplein,23
+2020,buurten,NH05,Plan van Gool,24
+2020,buurten,NH06,Rode Kruisbuurt,55
+2020,buurten,NJ01,Markengouw-Noord,34
+2020,buurten,NJ02,Markengouw-Midden,23
+2020,buurten,NJ03,Markengouw-Zuid,18
+2020,buurten,NJ04,Werengouw-Noord,43
+2020,buurten,NJ05,Werengouw-Midden,22
+2020,buurten,NJ06,Werengouw-Zuid,30
+2020,buurten,NK01,Bloemenbuurt-Noord,26
+2020,buurten,NK02,Bloemenbuurt-Zuid,22
+2020,buurten,NK03,Van der Pekbuurt,20
+2020,buurten,NL01,Vogelbuurt-Noord,26
+2020,buurten,NL02,Vliegenbos,62
+2020,buurten,NL03,Vogelbuurt-Zuid,25
+2020,buurten,NL04,IJplein e.o.,25
+2020,buurten,NM01,Blauwe Zand,22
+2020,buurten,NN01,Tuindorp Nieuwendam-West,27
+2020,buurten,NN02,Tuindorp Nieuwendam-Oost,28
+2020,buurten,NP01,Hamerstraatkwartier-West,46
+2020,buurten,NQ03,Zunderdorp,50
+2020,buurten,NQ04,Schellingwoude-West,59
+2020,buurten,NQ05,Schellingwoude-Oost,70
+2020,buurten,NQ08,Holysloot,52
+2020,buurten,NQ09,Ransdorp,60
+2020,buurten,NQ10,Durgerdam,62
+2020,buurten,SB05,Leeuwenveld,74
+2020,buurten,SB06,Bedrijventerrein Nijverheidslaan,42
+2020,buurten,SC01,Bedrijventerrein-Noord Weesp,31
+2020,buurten,SC02,Hogewey-Noord,35
+2020,buurten,SC03,Hogewey-Midden,22
+2020,buurten,SC04,Hogewey-Zuid,46
+2020,buurten,SC05,Weesp Dichtersbuurt,47
+2020,buurten,SC06,Weesp Schildersbuurt,30
+2020,buurten,SD01,Herensingelkwartier,49
+2020,buurten,SD02,Bedrijventerrein Van Houten,75
+2020,buurten,SD03,Weesp Centrum,51
+2020,buurten,SD04,Weesp-Zuid I,32
+2020,buurten,SD05,Weesp-Zuid II,30
+2020,buurten,SD06,De Klomp,60
+2020,buurten,SE01,Aetsveldsepolder,57
+2020,buurten,SE02,Aetsveld-Zuid,41
+2020,buurten,SE03,Aetsveld-Noord,40
+2020,buurten,SE04,Oostelijke Vechtoever,47
+2020,buurten,TA03,Amstel III deel A/B-Noord,51
+2020,buurten,TA05,Amstel III deel A/B-Zuid,81
+2020,buurten,TA07,Hoge Dijk,29
+2020,buurten,TB01,Venserpolder-West,19
+2020,buurten,TB02,Venserpolder-Oost,22
+2020,buurten,TC01,D-buurt,59
+2020,buurten,TC02,F-buurt,32
+2020,buurten,TC03,Amsterdamse Poort,8
+2020,buurten,TC04,Vogeltjeswei,31
+2020,buurten,TD01,Hoptille,35
+2020,buurten,TD02,Rechte H-buurt,15
+2020,buurten,TD03,Hakfort/Huigenbos,15
+2020,buurten,TD04,Huntum,53
+2020,buurten,TE01,E-buurt,44
+2020,buurten,TE02,G-buurt-West,28
+2020,buurten,TE03,G-buurt-Noord,6
+2020,buurten,TF01,G-buurt-Oost,44
+2020,buurten,TF02,Grunder/Koningshoef,31
+2020,buurten,TF03,Kantershof,25
+2020,buurten,TG01,Bijlmermuseum-Noord,10
+2020,buurten,TG02,Bijlmermuseum-Zuid,19
+2020,buurten,TG03,De Kameleon e.o.,19
+2020,buurten,TH01,Gooise Kant,44
+2020,buurten,TH02,Kortvoort,12
+2020,buurten,TH03,Kelbergen,18
+2020,buurten,TH04,K-buurt-Zuidwest,27
+2020,buurten,TH05,K-buurt-Zuidoost,36
+2020,buurten,TJ01,Holendrecht-West,9
+2020,buurten,TJ02,Holendrecht-Oost,35
+2020,buurten,TJ03,Holendrecht-Zuid,13
+2020,buurten,TK01,L-buurt,38
+2020,buurten,TL01,Reigersbos 1,21
+2020,buurten,TL02,Reigersbos 2,23
+2020,buurten,TL03,Reigersbos 3,22
+2020,buurten,TL04,Reigersbos 4,31
+2020,buurten,TM01,Gein 1,17
+2020,buurten,TM02,Gein 2,18
+2020,buurten,TM03,Gein 3,45
+2020,buurten,TM04,Gein 4,27
+2019,buurten,AA01,Planciusbuurt-Noord,41
+2019,buurten,AA02,Westelijke eilanden,50
+2019,buurten,AA03,Westerdokseiland,56
+2019,buurten,AA04,Planciusbuurt-Zuid,28
+2019,buurten,AA05,Haarlemmerbuurt-West,45
+2019,buurten,AA06,Haarlemmerbuurt-Oost,50
+2019,buurten,AB01,Marnixbuurt-Noord,40
+2019,buurten,AB02,Driehoekbuurt,51
+2019,buurten,AB03,Anjeliersbuurt-Noord,52
+2019,buurten,AB04,Zaagpoortbuurt,37
+2019,buurten,AB05,Anjeliersbuurt-Zuid,47
+2019,buurten,AB06,Marnixbuurt-Midden,54
+2019,buurten,AB07,Bloemgrachtbuurt,55
+2019,buurten,AB08,Groenmarktkadebuurt,58
+2019,buurten,AB09,Marnixbuurt-Zuid,47
+2019,buurten,AB10,Elandsgrachtbuurt,49
+2019,buurten,AB11,Passeerdersgrachtbuurt,51
+2019,buurten,AC01,Langestraat e.o.,64
+2019,buurten,AC02,Leliegracht e.o.,58
+2019,buurten,AC03,Felix Meritisbuurt,63
+2019,buurten,AC04,Leidsegracht-Noord,66
+2019,buurten,AD02,Hemelrijk,48
+2019,buurten,AD03,Nieuwendijk-Noord,47
+2019,buurten,AD04,Spuistraat-Noord,52
+2019,buurten,AD05,Nieuwe Kerk e.o.,52
+2019,buurten,AD06,Spuistraat-Zuid,52
+2019,buurten,AD07,Begijnhofbuurt,51
+2019,buurten,AD08,Kalverdriehoek,64
+2019,buurten,AE01,Kop Zeedijk,47
+2019,buurten,AE02,Oude Kerk e.o.,47
+2019,buurten,AE03,Burgwallen-Oost,44
+2019,buurten,AE04,Nes e.o.,61
+2019,buurten,AE05,BG-terrein e.o.,51
+2019,buurten,AF01,Oosterdokseiland,60
+2019,buurten,AF02,Lastage,56
+2019,buurten,AF03,Scheepvaarthuisbuurt,64
+2019,buurten,AF04,Rapenburg,52
+2019,buurten,AF05,Nieuwmarkt,38
+2019,buurten,AF06,Uilenburg,53
+2019,buurten,AF07,Valkenburg,57
+2019,buurten,AF08,Zuiderkerkbuurt,49
+2019,buurten,AF09,Waterloopleinbuurt,47
+2019,buurten,AG01,Leidsegracht-Zuid,62
+2019,buurten,AG04,Spiegelbuurt,63
+2019,buurten,AG06,Amstelveldbuurt,65
+2019,buurten,AH01,Leidsebuurt-Noordwest,56
+2019,buurten,AH02,Leidsebuurt-Noordoost,58
+2019,buurten,AH03,Weteringbuurt,61
+2019,buurten,AH04,Utrechtsebuurt-Zuid,56
+2019,buurten,AH05,Leidsebuurt-Zuidwest,47
+2019,buurten,AH06,Leidsebuurt-Zuidoost,54
+2019,buurten,AH07,Den Texbuurt,64
+2019,buurten,AH08,Frederikspleinbuurt,65
+2019,buurten,AJ01,Weesperbuurt,51
+2019,buurten,AJ02,Plantage,61
+2019,buurten,AJ03,Sarphatistrook,49
+2019,buurten,AJ04,Alexanderplein e.o.,66
+2019,buurten,AK01,Marine-Etablissement,50
+2019,buurten,AK02,Kattenburg,45
+2019,buurten,AK03,Wittenburg,42
+2019,buurten,AK04,Oostenburg,43
+2019,buurten,AK05,Czaar Peterbuurt,45
+2019,buurten,AK06,Het Funen,62
+2019,buurten,AK07,Kadijken,50
+2019,buurten,AK08,Kazernebuurt,47
+2019,buurten,EA03,Woon- en Groengebied Sloterdijk,72
+2019,buurten,EB04,Spaarndammerbuurt-Noordwest,37
+2019,buurten,EB05,Spaarndammerbuurt-Midden,40
+2019,buurten,EB06,Spaarndammerbuurt-Zuidwest,42
+2019,buurten,EB07,Spaarndammerbuurt-Noordoost,35
+2019,buurten,EB08,Zeeheldenbuurt,40
+2019,buurten,EB10,Spaarndammerbuurt-Zuidoost,40
+2019,buurten,EC01,Houthavens-West,77
+2019,buurten,EC02,Houthavens-Oost,55
+2019,buurten,ED01,Kolenkitbuurt-Noord,16
+2019,buurten,ED02,Kolenkitbuurt-Zuid,36
+2019,buurten,ED03,Laan van Spartaan,49
+2019,buurten,ED04,Robert Scottbuurt-West,38
+2019,buurten,EE01,Bosleeuw,34
+2019,buurten,EE02,Gibraltarbuurt,34
+2019,buurten,EE03,Bedrijventerrein Landlust,64
+2019,buurten,EE04,Landlust-Noord,34
+2019,buurten,EE05,Erasmusparkbuurt-Oost,49
+2019,buurten,EE06,Landlust-Zuid,42
+2019,buurten,EF01,Robert Scottbuurt-Oost,44
+2019,buurten,EF02,Erasmusparkbuurt-West,53
+2019,buurten,EG01,Bedrijvencentrum Westerkwartier,38
+2019,buurten,EG02,GWL-terrein,55
+2019,buurten,EG04,Marcanti,45
+2019,buurten,EH01,Westerstaatsman,50
+2019,buurten,EH02,Fannius Scholtenbuurt,45
+2019,buurten,EH03,Staatsliedenbuurt-Noordoost,33
+2019,buurten,EH04,De Wittenbuurt-Noord,49
+2019,buurten,EH05,De Wittenbuurt-Zuid,36
+2019,buurten,EH06,Buyskade e.o.,56
+2019,buurten,EJ01,Frederik Hendrikbuurt-Noord,50
+2019,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,47
+2019,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,47
+2019,buurten,EK02,Orteliusbuurt-Noord,40
+2019,buurten,EK03,Jan Maijenbuurt,36
+2019,buurten,EK04,John Franklinbuurt,37
+2019,buurten,EL01,Pieter van der Doesbuurt,43
+2019,buurten,EL02,Trompbuurt,56
+2019,buurten,EL03,Geuzenhofbuurt,62
+2019,buurten,EM01,Orteliusbuurt-Midden,47
+2019,buurten,EM02,Balboaplein e.o.,41
+2019,buurten,EM03,Orteliusbuurt-Zuid,44
+2019,buurten,EM04,Columbusplein e.o.,35
+2019,buurten,EN01,Filips van Almondekwartier,56
+2019,buurten,EN02,Kortenaerkwartier,48
+2019,buurten,EN03,Van Brakelkwartier,36
+2019,buurten,EN04,De Wester Quartier,38
+2019,buurten,EP01,Bellamybuurt-Noord,44
+2019,buurten,EP02,Bellamybuurt-Zuid,53
+2019,buurten,EQ01,Da Costabuurt-Noord,54
+2019,buurten,ER01,Postjeskade e.o.,54
+2019,buurten,ER02,Paramariboplein e.o.,58
+2019,buurten,ES01,Lootsbuurt,44
+2019,buurten,ES02,Borgerbuurt,30
+2019,buurten,ES03,Da Costabuurt-Zuid,53
+2019,buurten,ET01,Cremerbuurt-West,59
+2019,buurten,ET02,Vondelparkbuurt-West,62
+2019,buurten,EU01,Cremerbuurt-Oost,63
+2019,buurten,EU02,WG-terrein,54
+2019,buurten,EU03,Helmersbuurt-Oost,67
+2019,buurten,EV01,Vondelparkbuurt-Midden,51
+2019,buurten,EV02,Vondelparkbuurt-Oost,58
+2019,buurten,FA08,Sloterdijk Stationskwartier,44
+2019,buurten,FB02,De Eendracht,32
+2019,buurten,FB03,Ruys de Beerenbrouckbuurt,20
+2019,buurten,FB04,Eendrachtspark,25
+2019,buurten,FB05,Van Tijenbuurt,27
+2019,buurten,FC01,Jan de Louterbuurt,23
+2019,buurten,FC02,Lodewijk van Deysselbuurt,12
+2019,buurten,FC03,Confuciusbuurt,21
+2019,buurten,FD04,Dobbebuurt,17
+2019,buurten,FE03,Noordoever Sloterplas,42
+2019,buurten,FF01,Osdorper Bovenpolder,35
+2019,buurten,FF03,Bedrijvenpark Lutkemeer,35
+2019,buurten,FG01,Middelveldsche Akerpolder,31
+2019,buurten,FG02,De Aker-West,45
+2019,buurten,FG03,De Aker-Oost,48
+2019,buurten,FH02,Dijkgraafpleinbuurt,25
+2019,buurten,FJ01,Reimerswaal,15
+2019,buurten,FJ02,Botteskerkbuurt,22
+2019,buurten,FJ03,Zuidwestkwadrant-Noord,23
+2019,buurten,FJ04,Zuidwestkwadrant-Zuid,34
+2019,buurten,FK01,Wildeman,12
+2019,buurten,FK02,Meer en Oever,40
+2019,buurten,FK03,Osdorpplein e.o.,30
+2019,buurten,FK04,Calandlaan/Lelylaan,25
+2019,buurten,FK05,Osdorp-Zuidoost,35
+2019,buurten,FL01,Oostoever Sloterplas,52
+2019,buurten,FL02,Emanuel van Meterenbuurt,36
+2019,buurten,FL03,Jacob Geelbuurt,15
+2019,buurten,FM01,Lucas/Andreasziekenhuis e.o.,52
+2019,buurten,FM02,Overtoomse Veld-Noord,29
+2019,buurten,FM03,Rembrandtpark-Noord,66
+2019,buurten,FM04,Overtoomse Veld-Zuid,39
+2019,buurten,FM05,Rembrandtpark-Zuid,64
+2019,buurten,FM06,Johan Jongkindbuurt,11
+2019,buurten,FN01,Louis Crispijnbuurt,26
+2019,buurten,FN02,Jacques Veltmanbuurt,38
+2019,buurten,FN03,Medisch Centrum Slotervaart,45
+2019,buurten,FN04,Staalmanbuurt,32
+2019,buurten,FP01,Schipluidenbuurt,76
+2019,buurten,FP02,Koningin Wilhelminaplein,64
+2019,buurten,FP03,Andreasterrein,57
+2019,buurten,FP04,Delflandpleinbuurt-West,39
+2019,buurten,FP05,Delflandpleinbuurt-Oost,31
+2019,buurten,FP06,Riekerhaven,27
+2019,buurten,FQ01,Dorp Sloten,49
+2019,buurten,FQ02,Nieuw-Sloten-Noordwest,43
+2019,buurten,FQ03,Nieuw-Sloten-Noordoost,43
+2019,buurten,FQ04,Nieuw-Sloten-Zuidwest,60
+2019,buurten,FQ05,Belgiëplein e.o.,36
+2019,buurten,FQ06,Nieuw-Sloten-Zuidoost,41
+2019,buurten,FQ07,Sloterweg e.o.,59
+2019,buurten,FQ08,Park Haagseweg,64
+2019,buurten,FQ09,Riekerpolder,47
+2019,buurten,FQ10,Nieuwe Meer,19
+2019,buurten,KA01,Westlandgrachtbuurt,60
+2019,buurten,KA02,Surinamepleinbuurt,63
+2019,buurten,KA03,Legmeerpleinbuurt,61
+2019,buurten,KA04,Aalsmeerwegbuurt-West,62
+2019,buurten,KA05,Aalsmeerwegbuurt-Oost,56
+2019,buurten,KA06,Bedrijventerrein Schinkel,43
+2019,buurten,KB01,Schinkelbuurt-Noord,57
+2019,buurten,KB02,Schinkelbuurt-Zuid,40
+2019,buurten,KC02,Willemsparkbuurt-Noord,69
+2019,buurten,KC03,Valeriusbuurt-West,66
+2019,buurten,KC04,Valeriusbuurt-Oost,71
+2019,buurten,KD02,Cornelis Schuytbuurt,70
+2019,buurten,KD03,Concertgebouwbuurt,67
+2019,buurten,KD04,P.C. Hooftbuurt,63
+2019,buurten,KD06,Banpleinbuurt,71
+2019,buurten,KD07,Hondecoeterbuurt,67
+2019,buurten,KD08,Johannes Vermeerbuurt,66
+2019,buurten,KD09,Duivelseiland,64
+2019,buurten,KD10,Harmoniehofbuurt,57
+2019,buurten,KE01,Frans Halsbuurt,55
+2019,buurten,KE02,Gerard Doubuurt,49
+2019,buurten,KE03,Hercules Seghersbuurt,49
+2019,buurten,KE04,Sarphatiparkbuurt,55
+2019,buurten,KE05,Hemonybuurt,62
+2019,buurten,KF01,Cornelis Troostbuurt,53
+2019,buurten,KF02,Lizzy Ansinghbuurt,46
+2019,buurten,KF03,Van der Helstpleinbuurt,56
+2019,buurten,KF04,Willibrordusbuurt,47
+2019,buurten,KG01,BurgemeesterTellegenbuurt-West,31
+2019,buurten,KG02,Burgemeester Tellegenbuurt-Oost,37
+2019,buurten,KG03,Diamantbuurt,32
+2019,buurten,KH01,Bertelmanpleinbuurt,35
+2019,buurten,KH02,Olympisch Stadion e.o.,57
+2019,buurten,KH03,Marathonbuurt-West,29
+2019,buurten,KH04,Marathonbuurt-Oost,37
+2019,buurten,KH05,Van Tuyllbuurt,58
+2019,buurten,KH06,IJsbaanpad e.o.,72
+2019,buurten,KJ01,Hiltonbuurt,71
+2019,buurten,KJ02,Minervabuurt-Noord,72
+2019,buurten,KJ03,Minervabuurt-Midden,73
+2019,buurten,KJ04,Minervabuurt-Zuid,70
+2019,buurten,KJ05,Beethovenbuurt,69
+2019,buurten,KJ06,Diepenbrockbuurt,77
+2019,buurten,KK01,Wielingenbuurt,67
+2019,buurten,KK02,Scheldebuurt-West,62
+2019,buurten,KK03,Scheldebuurt-Midden,66
+2019,buurten,KK04,Scheldebuurt-Oost,65
+2019,buurten,KK05,Veluwebuurt,48
+2019,buurten,KK06,Kop Zuidas,83
+2019,buurten,KL01,IJselbuurt-West,45
+2019,buurten,KL02,IJselbuurt-Oost,49
+2019,buurten,KM01,Kromme Mijdrechtbuurt,50
+2019,buurten,KM02,Rijnbuurt-West,26
+2019,buurten,KM03,Rijnbuurt-Midden,55
+2019,buurten,KM04,Rijnbuurt-Oost,58
+2019,buurten,KN01,Prinses Irenebuurt,74
+2019,buurten,KP01,Zuidas-Noord,72
+2019,buurten,KP03,VU-kwartier,51
+2019,buurten,KP04,Zuidas-Zuid,60
+2019,buurten,KP05,Vivaldi,82
+2019,buurten,KQ01,Amsterdamse Bos,40
+2019,buurten,KQ03,Buitenveldert-West-Midden,60
+2019,buurten,KQ04,Gelderlandpleinbuurt,49
+2019,buurten,KQ05,Buitenveldert-Zuidwest,52
+2019,buurten,KQ06,Buitenveldert-Zuid-Midden,51
+2019,buurten,KR01,De Klenckebuurt,47
+2019,buurten,KR02,Buitenveldert-Oost-Midden,39
+2019,buurten,KR03,Buitenveldert-Zuidoost,51
+2019,buurten,MA01,Java-eiland,65
+2019,buurten,MA02,KNSM-eiland,57
+2019,buurten,MA03,Oostelijke Handelskade,60
+2019,buurten,MA04,Rietlanden,58
+2019,buurten,MA05,Sporenburg,68
+2019,buurten,MA06,Borneo,65
+2019,buurten,MA07,Entrepot-Noordwest,42
+2019,buurten,MA09,Architectenbuurt,49
+2019,buurten,MA10,Cruquiusbuurt,71
+2019,buurten,MA11,Bedrijvengebied Zeeburgerkade,57
+2019,buurten,MB01,Weesperzijde-Noord,69
+2019,buurten,MB02,Weesperzijde-Midden/Zuid,61
+2019,buurten,MB03,Parooldriehoek,31
+2019,buurten,MC01,Oosterparkbuurt-Noordwest,48
+2019,buurten,MC02,Oosterpark,33
+2019,buurten,MC03,Oosterparkbuurt-Zuidwest,37
+2019,buurten,MC04,Oosterparkbuurt-Zuidoost,49
+2019,buurten,MD01,Transvaalbuurt-West,36
+2019,buurten,MD02,Transvaalbuurt-Oost,40
+2019,buurten,ME01,Dapperbuurt-Noord,40
+2019,buurten,ME02,Dapperbuurt-Zuid,43
+2019,buurten,ME03,Oostpoort,53
+2019,buurten,MF01,Timorpleinbuurt-Noord,49
+2019,buurten,MF02,Timorpleinbuurt-Zuid,45
+2019,buurten,MF03,Ambonpleinbuurt,26
+2019,buurten,MG01,Makassarpleinbuurt,29
+2019,buurten,MG02,Zeeburgerdijk-Oost,59
+2019,buurten,MG03,Sumatraplantsoenbuurt,30
+2019,buurten,MH02,Sportheldenbuurt,60
+2019,buurten,MH04,Baaibuurt-West,75
+2019,buurten,MH05,Baaibuurt-Oost,72
+2019,buurten,MH06,Bovendiep/Diemerpark,49
+2019,buurten,MJ01,Steigereiland-Zuid,60
+2019,buurten,MJ02,Steigereiland-Noord,50
+2019,buurten,MJ03,Rieteilanden-West,71
+2019,buurten,MJ04,Joris Ivenspleinbuurt,49
+2019,buurten,MJ05,Ed Pelsterparkbuurt,52
+2019,buurten,ML01,Havenkwartier IJburg,33
+2019,buurten,ML02,Theo van Goghparkbuurt,60
+2019,buurten,ML03,Rieteiland-Oost,90
+2019,buurten,MM01,Van der Kunbuurt,28
+2019,buurten,MM02,De Eenhoorn,57
+2019,buurten,MM03,Don Bosco,60
+2019,buurten,MM04,Julianapark,72
+2019,buurten,MM06,Tuindorp Amstelstation,14
+2019,buurten,MM07,De Wetbuurt,45
+2019,buurten,MM08,Tuindorp Frankendael,35
+2019,buurten,MN01,Linnaeusparkbuurt,68
+2019,buurten,MN02,Middenmeer-Noord,65
+2019,buurten,MN03,Middenmeer-Zuid,66
+2019,buurten,MN04,Science Park-Noord,78
+2019,buurten,MN05,Science Park-Zuid,24
+2019,buurten,MN06,Sportpark Middenmeer-Zuid,50
+2019,buurten,MN08,Park de Meer,58
+2019,buurten,MP03,Betondorp,27
+2019,buurten,MQ01,De Omval,74
+2019,buurten,MQ03,Amstelglorie,62
+2019,buurten,MQ04,Amstelkwartier-West,79
+2019,buurten,MQ05,Amstelkwartier-Noord,77
+2019,buurten,MQ07,Weespertrekvaart,55
+2019,buurten,NA01,Noorder IJplas,43
+2019,buurten,NA04,Twiske-West,45
+2019,buurten,NA06,Circus/Kermisbuurt,28
+2019,buurten,NA07,Molenwijk,14
+2019,buurten,NB03,NDSM terrein,72
+2019,buurten,NB04,Buiksloterham-Zuid,59
+2019,buurten,NB07,Overhoeks,68
+2019,buurten,NC01,Tuindorp Oostzaan-West,21
+2019,buurten,NC02,Tuindorp Oostzaan-Oost,24
+2019,buurten,NC03,Terrasdorp,21
+2019,buurten,NC04,De Bongerd,52
+2019,buurten,ND01,Twiske-Oost,29
+2019,buurten,ND02,Kadoelen,55
+2019,buurten,NE01,Banne-Noordwest,15
+2019,buurten,NE02,Banne-Noordoost,20
+2019,buurten,NE03,Banne-Zuidwest,21
+2019,buurten,NE04,Banne-Zuidoost,31
+2019,buurten,NE05,Buiksloterbreek,66
+2019,buurten,NE06,Marjoleinterrein,42
+2019,buurten,NF01,Buiksloterdijk-West,66
+2019,buurten,NF02,Buiksloterdijk-Oost,65
+2019,buurten,NF03,Nieuwendammerdijk-West,73
+2019,buurten,NF04,Nieuwendammerdijk-Oost,73
+2019,buurten,NG01,Elzenhagen-Noord,57
+2019,buurten,NG02,Elzenhagen-Zuid,36
+2019,buurten,NG03,Nintemanterrein,77
+2019,buurten,NH01,Buikslotermeer-Noord,40
+2019,buurten,NH02,De Kleine Wereld,13
+2019,buurten,NH03,Loenermark,25
+2019,buurten,NH04,Buikslotermeerplein,24
+2019,buurten,NH05,Plan van Gool,24
+2019,buurten,NH06,Rode Kruisbuurt,64
+2019,buurten,NJ01,Markengouw-Noord,37
+2019,buurten,NJ02,Markengouw-Midden,22
+2019,buurten,NJ03,Markengouw-Zuid,14
+2019,buurten,NJ04,Werengouw-Noord,44
+2019,buurten,NJ05,Werengouw-Midden,20
+2019,buurten,NJ06,Werengouw-Zuid,28
+2019,buurten,NK01,Bloemenbuurt-Noord,26
+2019,buurten,NK02,Bloemenbuurt-Zuid,24
+2019,buurten,NK03,Van der Pekbuurt,20
+2019,buurten,NL01,Vogelbuurt-Noord,27
+2019,buurten,NL02,Vliegenbos,65
+2019,buurten,NL03,Vogelbuurt-Zuid,25
+2019,buurten,NL04,IJplein e.o.,26
+2019,buurten,NM01,Blauwe Zand,20
+2019,buurten,NN01,Tuindorp Nieuwendam-West,26
+2019,buurten,NN02,Tuindorp Nieuwendam-Oost,27
+2019,buurten,NP01,Hamerstraatkwartier-West,48
+2019,buurten,NQ03,Zunderdorp,51
+2019,buurten,NQ04,Schellingwoude-West,54
+2019,buurten,NQ05,Schellingwoude-Oost,71
+2019,buurten,NQ08,Holysloot,54
+2019,buurten,NQ09,Ransdorp,62
+2019,buurten,NQ10,Durgerdam,64
+2019,buurten,TA03,Amstel III deel A/B-Noord,41
+2019,buurten,TA05,Amstel III deel A/B-Zuid,78
+2019,buurten,TA07,Hoge Dijk,22
+2019,buurten,TB01,Venserpolder-West,18
+2019,buurten,TB02,Venserpolder-Oost,21
+2019,buurten,TC01,D-buurt,56
+2019,buurten,TC02,F-buurt,30
+2019,buurten,TC03,Amsterdamse Poort,8
+2019,buurten,TC04,Vogeltjeswei,33
+2019,buurten,TD01,Hoptille,24
+2019,buurten,TD02,Rechte H-buurt,14
+2019,buurten,TD03,Hakfort/Huigenbos,16
+2019,buurten,TD04,Huntum,49
+2019,buurten,TE01,E-buurt,44
+2019,buurten,TE02,G-buurt-West,29
+2019,buurten,TE03,G-buurt-Noord,6
+2019,buurten,TF01,G-buurt-Oost,43
+2019,buurten,TF02,Grunder/Koningshoef,30
+2019,buurten,TF03,Kantershof,24
+2019,buurten,TG01,Bijlmermuseum-Noord,11
+2019,buurten,TG02,Bijlmermuseum-Zuid,19
+2019,buurten,TG03,De Kameleon e.o.,18
+2019,buurten,TH01,Gooise Kant,56
+2019,buurten,TH02,Kortvoort,11
+2019,buurten,TH03,Kelbergen,19
+2019,buurten,TH04,K-buurt-Zuidwest,26
+2019,buurten,TH05,K-buurt-Zuidoost,37
+2019,buurten,TJ01,Holendrecht-West,9
+2019,buurten,TJ02,Holendrecht-Oost,34
+2019,buurten,TJ03,Holendrecht-Zuid,12
+2019,buurten,TK01,L-buurt,37
+2019,buurten,TL01,Reigersbos 1,21
+2019,buurten,TL02,Reigersbos 2,22
+2019,buurten,TL03,Reigersbos 3,23
+2019,buurten,TL04,Reigersbos 4,31
+2019,buurten,TM01,Gein 1,18
+2019,buurten,TM02,Gein 2,18
+2019,buurten,TM03,Gein 3,45
+2019,buurten,TM04,Gein 4,26
+2013,buurten,AA01,Planciusbuurt-Noord,43
+2013,buurten,AA02,Westelijke eilanden,47
+2013,buurten,AA03,Westerdokseiland,56
+2013,buurten,AA04,Planciusbuurt-Zuid,27
+2013,buurten,AA05,Haarlemmerbuurt-West,42
+2013,buurten,AA06,Haarlemmerbuurt-Oost,50
+2013,buurten,AB01,Marnixbuurt-Noord,36
+2013,buurten,AB02,Driehoekbuurt,47
+2013,buurten,AB03,Anjeliersbuurt-Noord,48
+2013,buurten,AB04,Zaagpoortbuurt,35
+2013,buurten,AB05,Anjeliersbuurt-Zuid,43
+2013,buurten,AB06,Marnixbuurt-Midden,58
+2013,buurten,AB07,Bloemgrachtbuurt,52
+2013,buurten,AB08,Groenmarktkadebuurt,30
+2013,buurten,AB09,Marnixbuurt-Zuid,52
+2013,buurten,AB10,Elandsgrachtbuurt,45
+2013,buurten,AB11,Passeerdersgrachtbuurt,50
+2013,buurten,AC01,Langestraat e.o.,65
+2013,buurten,AC02,Leliegracht e.o.,61
+2013,buurten,AC03,Felix Meritisbuurt,61
+2013,buurten,AC04,Leidsegracht-Noord,61
+2013,buurten,AD02,Hemelrijk,52
+2013,buurten,AD03,Nieuwendijk-Noord,41
+2013,buurten,AD04,Spuistraat-Noord,47
+2013,buurten,AD05,Nieuwe Kerk e.o.,56
+2013,buurten,AD06,Spuistraat-Zuid,41
+2013,buurten,AD07,Begijnhofbuurt,46
+2013,buurten,AD08,Kalverdriehoek,52
+2013,buurten,AE01,Kop Zeedijk,49
+2013,buurten,AE02,Oude Kerk e.o.,49
+2013,buurten,AE03,Burgwallen-Oost,43
+2013,buurten,AE04,Nes e.o.,59
+2013,buurten,AE05,BG-terrein e.o.,54
+2013,buurten,AF01,Oosterdokseiland,42
+2013,buurten,AF02,Lastage,53
+2013,buurten,AF03,Scheepvaarthuisbuurt,65
+2013,buurten,AF04,Rapenburg,48
+2013,buurten,AF05,Nieuwmarkt,37
+2013,buurten,AF06,Uilenburg,53
+2013,buurten,AF07,Valkenburg,57
+2013,buurten,AF08,Zuiderkerkbuurt,47
+2013,buurten,AF09,Waterloopleinbuurt,52
+2013,buurten,AG01,Leidsegracht-Zuid,64
+2013,buurten,AG04,Spiegelbuurt,64
+2013,buurten,AG06,Amstelveldbuurt,63
+2013,buurten,AH01,Leidsebuurt-Noordwest,65
+2013,buurten,AH02,Leidsebuurt-Noordoost,60
+2013,buurten,AH03,Weteringbuurt,58
+2013,buurten,AH04,Utrechtsebuurt-Zuid,56
+2013,buurten,AH05,Leidsebuurt-Zuidwest,37
+2013,buurten,AH06,Leidsebuurt-Zuidoost,52
+2013,buurten,AH07,Den Texbuurt,59
+2013,buurten,AH08,Frederikspleinbuurt,64
+2013,buurten,AJ01,Weesperbuurt,50
+2013,buurten,AJ02,Plantage,48
+2013,buurten,AJ03,Sarphatistrook,51
+2013,buurten,AJ04,Alexanderplein e.o.,60
+2013,buurten,AK01,Marine-Etablissement,49
+2013,buurten,AK02,Kattenburg,38
+2013,buurten,AK03,Wittenburg,39
+2013,buurten,AK04,Oostenburg,37
+2013,buurten,AK05,Czaar Peterbuurt,35
+2013,buurten,AK06,Het Funen,59
+2013,buurten,AK07,Kadijken,51
+2013,buurten,AK08,Kazernebuurt,43
+2013,buurten,EA03,Woon- en Groengebied Sloterdijk,37
+2013,buurten,EB04,Spaarndammerbuurt-Noordwest,31
+2013,buurten,EB05,Spaarndammerbuurt-Midden,35
+2013,buurten,EB06,Spaarndammerbuurt-Zuidwest,38
+2013,buurten,EB07,Spaarndammerbuurt-Noordoost,29
+2013,buurten,EB08,Zeeheldenbuurt,35
+2013,buurten,EB10,Spaarndammerbuurt-Zuidoost,38
+2013,buurten,EC01,Houthavens-West,62
+2013,buurten,EC02,Houthavens-Oost,53
+2013,buurten,ED01,Kolenkitbuurt-Noord,13
+2013,buurten,ED02,Kolenkitbuurt-Zuid,33
+2013,buurten,ED03,Laan van Spartaan,36
+2013,buurten,ED04,Robert Scottbuurt-West,31
+2013,buurten,EE01,Bosleeuw,27
+2013,buurten,EE02,Gibraltarbuurt,28
+2013,buurten,EE03,Bedrijventerrein Landlust,28
+2013,buurten,EE04,Landlust-Noord,30
+2013,buurten,EE05,Erasmusparkbuurt-Oost,47
+2013,buurten,EE06,Landlust-Zuid,37
+2013,buurten,EF01,Robert Scottbuurt-Oost,35
+2013,buurten,EF02,Erasmusparkbuurt-West,46
+2013,buurten,EG01,Bedrijvencentrum Westerkwartier,31
+2013,buurten,EG02,GWL-terrein,54
+2013,buurten,EG03,Markthallen,12
+2013,buurten,EG04,Marcanti,39
+2013,buurten,EH01,Westerstaatsman,47
+2013,buurten,EH02,Fannius Scholtenbuurt,42
+2013,buurten,EH03,Staatsliedenbuurt-Noordoost,25
+2013,buurten,EH04,De Wittenbuurt-Noord,43
+2013,buurten,EH05,De Wittenbuurt-Zuid,36
+2013,buurten,EH06,Buyskade e.o.,48
+2013,buurten,EJ01,Frederik Hendrikbuurt-Noord,44
+2013,buurten,EJ02,Frederik Hendrikbuurt-Zuidwest,45
+2013,buurten,EJ03,Frederik Hendrikbuurt-Zuidoost,44
+2013,buurten,EK02,Orteliusbuurt-Noord,37
+2013,buurten,EK03,Jan Maijenbuurt,30
+2013,buurten,EK04,John Franklinbuurt,36
+2013,buurten,EL01,Pieter van der Doesbuurt,40
+2013,buurten,EL02,Trompbuurt,53
+2013,buurten,EL03,Geuzenhofbuurt,58
+2013,buurten,EM01,Orteliusbuurt-Midden,42
+2013,buurten,EM02,Balboaplein e.o.,33
+2013,buurten,EM03,Orteliusbuurt-Zuid,40
+2013,buurten,EM04,Columbusplein e.o.,28
+2013,buurten,EN01,Filips van Almondekwartier,49
+2013,buurten,EN02,Kortenaerkwartier,43
+2013,buurten,EN03,Van Brakelkwartier,29
+2013,buurten,EN04,De Wester Quartier,29
+2013,buurten,EP01,Bellamybuurt-Noord,36
+2013,buurten,EP02,Bellamybuurt-Zuid,43
+2013,buurten,EQ01,Da Costabuurt-Noord,51
+2013,buurten,ER01,Postjeskade e.o.,49
+2013,buurten,ER02,Paramariboplein e.o.,54
+2013,buurten,ES01,Lootsbuurt,37
+2013,buurten,ES02,Borgerbuurt,24
+2013,buurten,ES03,Da Costabuurt-Zuid,51
+2013,buurten,ET01,Cremerbuurt-West,54
+2013,buurten,ET02,Vondelparkbuurt-West,56
+2013,buurten,EU01,Cremerbuurt-Oost,58
+2013,buurten,EU02,WG-terrein,50
+2013,buurten,EU03,Helmersbuurt-Oost,65
+2013,buurten,EV01,Vondelparkbuurt-Midden,48
+2013,buurten,EV02,Vondelparkbuurt-Oost,58
+2013,buurten,FB02,De Eendracht,30
+2013,buurten,FB03,Ruys de Beerenbrouckbuurt,19
+2013,buurten,FB04,Eendrachtspark,32
+2013,buurten,FB05,Van Tijenbuurt,22
+2013,buurten,FC01,Jan de Louterbuurt,23
+2013,buurten,FC02,Lodewijk van Deysselbuurt,12
+2013,buurten,FC03,Confuciusbuurt,15
+2013,buurten,FD04,Dobbebuurt,16
+2013,buurten,FE03,Noordoever Sloterplas,37
+2013,buurten,FF01,Osdorper Bovenpolder,34
+2013,buurten,FG01,Middelveldsche Akerpolder,28
+2013,buurten,FG02,De Aker-West,45
+2013,buurten,FG03,De Aker-Oost,47
+2013,buurten,FH02,Dijkgraafpleinbuurt,22
+2013,buurten,FJ01,Reimerswaal,12
+2013,buurten,FJ02,Botteskerkbuurt,20
+2013,buurten,FJ03,Zuidwestkwadrant-Noord,22
+2013,buurten,FJ04,Zuidwestkwadrant-Zuid,33
+2013,buurten,FK01,Wildeman,12
+2013,buurten,FK02,Meer en Oever,41
+2013,buurten,FK03,Osdorpplein e.o.,25
+2013,buurten,FK04,Calandlaan/Lelylaan,23
+2013,buurten,FK05,Osdorp-Zuidoost,31
+2013,buurten,FL01,Oostoever Sloterplas,52
+2013,buurten,FL02,Emanuel van Meterenbuurt,34
+2013,buurten,FL03,Jacob Geelbuurt,16
+2013,buurten,FM02,Overtoomse Veld-Noord,20
+2013,buurten,FM03,Rembrandtpark-Noord,65
+2013,buurten,FM04,Overtoomse Veld-Zuid,24
+2013,buurten,FM05,Rembrandtpark-Zuid,58
+2013,buurten,FM06,Johan Jongkindbuurt,10
+2013,buurten,FN01,Louis Crispijnbuurt,21
+2013,buurten,FN02,Jacques Veltmanbuurt,29
+2013,buurten,FN03,Medisch Centrum Slotervaart,62
+2013,buurten,FN04,Staalmanbuurt,21
+2013,buurten,FP02,Koningin Wilhelminaplein,65
+2013,buurten,FP03,Andreasterrein,56
+2013,buurten,FP04,Delflandpleinbuurt-West,33
+2013,buurten,FP05,Delflandpleinbuurt-Oost,32
+2013,buurten,FQ01,Dorp Sloten,46
+2013,buurten,FQ02,Nieuw-Sloten-Noordwest,41
+2013,buurten,FQ03,Nieuw-Sloten-Noordoost,39
+2013,buurten,FQ04,Nieuw-Sloten-Zuidwest,56
+2013,buurten,FQ05,Belgiëplein e.o.,34
+2013,buurten,FQ06,Nieuw-Sloten-Zuidoost,43
+2013,buurten,FQ07,Sloterweg e.o.,61
+2013,buurten,FQ08,Park Haagseweg,62
+2013,buurten,FQ09,Riekerpolder,35
+2013,buurten,FQ10,Nieuwe Meer,14
+2013,buurten,KA01,Westlandgrachtbuurt,53
+2013,buurten,KA02,Surinamepleinbuurt,58
+2013,buurten,KA03,Legmeerpleinbuurt,54
+2013,buurten,KA04,Aalsmeerwegbuurt-West,57
+2013,buurten,KA05,Aalsmeerwegbuurt-Oost,54
+2013,buurten,KA06,Bedrijventerrein Schinkel,50
+2013,buurten,KB01,Schinkelbuurt-Noord,55
+2013,buurten,KB02,Schinkelbuurt-Zuid,37
+2013,buurten,KC02,Willemsparkbuurt-Noord,65
+2013,buurten,KC03,Valeriusbuurt-West,64
+2013,buurten,KC04,Valeriusbuurt-Oost,72
+2013,buurten,KD02,Cornelis Schuytbuurt,70
+2013,buurten,KD03,Concertgebouwbuurt,68
+2013,buurten,KD04,P.C. Hooftbuurt,60
+2013,buurten,KD06,Banpleinbuurt,71
+2013,buurten,KD07,Hondecoeterbuurt,66
+2013,buurten,KD08,Johannes Vermeerbuurt,70
+2013,buurten,KD09,Duivelseiland,62
+2013,buurten,KD10,Harmoniehofbuurt,58
+2013,buurten,KE01,Frans Halsbuurt,54
+2013,buurten,KE02,Gerard Doubuurt,45
+2013,buurten,KE03,Hercules Seghersbuurt,45
+2013,buurten,KE04,Sarphatiparkbuurt,51
+2013,buurten,KE05,Hemonybuurt,57
+2013,buurten,KF01,Cornelis Troostbuurt,50
+2013,buurten,KF02,Lizzy Ansinghbuurt,40
+2013,buurten,KF03,Van der Helstpleinbuurt,51
+2013,buurten,KF04,Willibrordusbuurt,44
+2013,buurten,KG01,BurgemeesterTellegenbuurt-West,29
+2013,buurten,KG02,Burgemeester Tellegenbuurt-Oost,35
+2013,buurten,KG03,Diamantbuurt,29
+2013,buurten,KH01,Bertelmanpleinbuurt,31
+2013,buurten,KH02,Olympisch Stadion e.o.,58
+2013,buurten,KH03,Marathonbuurt-West,23
+2013,buurten,KH04,Marathonbuurt-Oost,28
+2013,buurten,KH05,Van Tuyllbuurt,55
+2013,buurten,KH06,IJsbaanpad e.o.,60
+2013,buurten,KJ01,Hiltonbuurt,63
+2013,buurten,KJ02,Minervabuurt-Noord,71
+2013,buurten,KJ03,Minervabuurt-Midden,70
+2013,buurten,KJ04,Minervabuurt-Zuid,69
+2013,buurten,KJ05,Beethovenbuurt,68
+2013,buurten,KJ06,Diepenbrockbuurt,77
+2013,buurten,KK01,Wielingenbuurt,65
+2013,buurten,KK02,Scheldebuurt-West,57
+2013,buurten,KK03,Scheldebuurt-Midden,64
+2013,buurten,KK04,Scheldebuurt-Oost,61
+2013,buurten,KK05,Veluwebuurt,47
+2013,buurten,KK06,Kop Zuidas,66
+2013,buurten,KL01,IJselbuurt-West,40
+2013,buurten,KL02,IJselbuurt-Oost,43
+2013,buurten,KM01,Kromme Mijdrechtbuurt,42
+2013,buurten,KM02,Rijnbuurt-West,20
+2013,buurten,KM03,Rijnbuurt-Midden,52
+2013,buurten,KM04,Rijnbuurt-Oost,53
+2013,buurten,KN01,Prinses Irenebuurt,71
+2013,buurten,KP01,Zuidas-Noord,34
+2013,buurten,KP03,VU-kwartier,43
+2013,buurten,KP04,Zuidas-Zuid,62
+2013,buurten,KP05,Vivaldi,71
+2013,buurten,KQ01,Amsterdamse Bos,36
+2013,buurten,KQ03,Buitenveldert-West-Midden,58
+2013,buurten,KQ04,Gelderlandpleinbuurt,40
+2013,buurten,KQ05,Buitenveldert-Zuidwest,49
+2013,buurten,KQ06,Buitenveldert-Zuid-Midden,48
+2013,buurten,KR01,De Klenckebuurt,44
+2013,buurten,KR02,Buitenveldert-Oost-Midden,33
+2013,buurten,KR03,Buitenveldert-Zuidoost,46
+2013,buurten,MA01,Java-eiland,65
+2013,buurten,MA02,KNSM-eiland,56
+2013,buurten,MA03,Oostelijke Handelskade,60
+2013,buurten,MA04,Rietlanden,54
+2013,buurten,MA05,Sporenburg,64
+2013,buurten,MA06,Borneo,61
+2013,buurten,MA07,Entrepot-Noordwest,39
+2013,buurten,MA09,Architectenbuurt,44
+2013,buurten,MA11,Bedrijvengebied Zeeburgerkade,47
+2013,buurten,MB01,Weesperzijde-Noord,66
+2013,buurten,MB02,Weesperzijde-Midden/Zuid,52
+2013,buurten,MB03,Parooldriehoek,71
+2013,buurten,MC01,Oosterparkbuurt-Noordwest,41
+2013,buurten,MC02,Oosterpark,29
+2013,buurten,MC03,Oosterparkbuurt-Zuidwest,28
+2013,buurten,MC04,Oosterparkbuurt-Zuidoost,44
+2013,buurten,MD01,Transvaalbuurt-West,33
+2013,buurten,MD02,Transvaalbuurt-Oost,31
+2013,buurten,ME01,Dapperbuurt-Noord,32
+2013,buurten,ME02,Dapperbuurt-Zuid,35
+2013,buurten,ME03,Oostpoort,28
+2013,buurten,MF01,Timorpleinbuurt-Noord,42
+2013,buurten,MF02,Timorpleinbuurt-Zuid,39
+2013,buurten,MF03,Ambonpleinbuurt,21
+2013,buurten,MG01,Makassarpleinbuurt,24
+2013,buurten,MG02,Zeeburgerdijk-Oost,60
+2013,buurten,MG03,Sumatraplantsoenbuurt,24
+2013,buurten,MH04,Baaibuurt-West,74
+2013,buurten,MH05,Baaibuurt-Oost,67
+2013,buurten,MH06,Bovendiep/Diemerpark,44
+2013,buurten,MJ01,Steigereiland-Zuid,56
+2013,buurten,MJ02,Steigereiland-Noord,48
+2013,buurten,MJ03,Rieteilanden-West,69
+2013,buurten,MJ04,Joris Ivenspleinbuurt,49
+2013,buurten,MJ05,Ed Pelsterparkbuurt,45
+2013,buurten,ML01,Havenkwartier IJburg,31
+2013,buurten,ML02,Theo van Goghparkbuurt,54
+2013,buurten,ML03,Rieteiland-Oost,84
+2013,buurten,MM01,Van der Kunbuurt,23
+2013,buurten,MM02,De Eenhoorn,63
+2013,buurten,MM03,Don Bosco,55
+2013,buurten,MM04,Julianapark,63
+2013,buurten,MM06,Tuindorp Amstelstation,18
+2013,buurten,MM07,De Wetbuurt,39
+2013,buurten,MM08,Tuindorp Frankendael,30
+2013,buurten,MN01,Linnaeusparkbuurt,62
+2013,buurten,MN02,Middenmeer-Noord,60
+2013,buurten,MN03,Middenmeer-Zuid,61
+2013,buurten,MN04,Science Park-Noord,82
+2013,buurten,MN06,Sportpark Middenmeer-Zuid,49
+2013,buurten,MN08,Park de Meer,58
+2013,buurten,MP03,Betondorp,22
+2013,buurten,MQ01,De Omval,73
+2013,buurten,MQ03,Amstelglorie,40
+2013,buurten,MQ04,Amstelkwartier-West,52
+2013,buurten,MQ07,Weespertrekvaart,73
+2013,buurten,NA01,Noorder IJplas,44
+2013,buurten,NA04,Twiske-West,44
+2013,buurten,NA06,Circus/Kermisbuurt,29
+2013,buurten,NA07,Molenwijk,14
+2013,buurten,NB03,NDSM terrein,82
+2013,buurten,NB07,Overhoeks,59
+2013,buurten,NC01,Tuindorp Oostzaan-West,17
+2013,buurten,NC02,Tuindorp Oostzaan-Oost,16
+2013,buurten,NC03,Terrasdorp,18
+2013,buurten,NC04,De Bongerd,43
+2013,buurten,ND01,Twiske-Oost,30
+2013,buurten,ND02,Kadoelen,42
+2013,buurten,NE01,Banne-Noordwest,12
+2013,buurten,NE02,Banne-Noordoost,16
+2013,buurten,NE03,Banne-Zuidwest,16
+2013,buurten,NE04,Banne-Zuidoost,26
+2013,buurten,NE05,Buiksloterbreek,67
+2013,buurten,NE06,Marjoleinterrein,35
+2013,buurten,NF01,Buiksloterdijk-West,61
+2013,buurten,NF02,Buiksloterdijk-Oost,73
+2013,buurten,NF03,Nieuwendammerdijk-West,70
+2013,buurten,NF04,Nieuwendammerdijk-Oost,71
+2013,buurten,NG01,Elzenhagen-Noord,51
+2013,buurten,NG03,Nintemanterrein,63
+2013,buurten,NH01,Buikslotermeer-Noord,41
+2013,buurten,NH02,De Kleine Wereld,12
+2013,buurten,NH03,Loenermark,20
+2013,buurten,NH04,Buikslotermeerplein,25
+2013,buurten,NH05,Plan van Gool,21
+2013,buurten,NH06,Rode Kruisbuurt,58
+2013,buurten,NJ01,Markengouw-Noord,37
+2013,buurten,NJ02,Markengouw-Midden,16
+2013,buurten,NJ03,Markengouw-Zuid,15
+2013,buurten,NJ04,Werengouw-Noord,49
+2013,buurten,NJ05,Werengouw-Midden,15
+2013,buurten,NJ06,Werengouw-Zuid,26
+2013,buurten,NK01,Bloemenbuurt-Noord,16
+2013,buurten,NK02,Bloemenbuurt-Zuid,18
+2013,buurten,NK03,Van der Pekbuurt,17
+2013,buurten,NL01,Vogelbuurt-Noord,25
+2013,buurten,NL02,Vliegenbos,50
+2013,buurten,NL03,Vogelbuurt-Zuid,19
+2013,buurten,NL04,IJplein e.o.,22
+2013,buurten,NM01,Blauwe Zand,15
+2013,buurten,NN01,Tuindorp Nieuwendam-West,18
+2013,buurten,NN02,Tuindorp Nieuwendam-Oost,24
+2013,buurten,NP01,Hamerstraatkwartier-West,41
+2013,buurten,NQ03,Zunderdorp,43
+2013,buurten,NQ04,Schellingwoude-West,59
+2013,buurten,NQ05,Schellingwoude-Oost,58
+2013,buurten,NQ08,Holysloot,43
+2013,buurten,NQ09,Ransdorp,55
+2013,buurten,NQ10,Durgerdam,58
+2013,buurten,TA03,Amstel III deel A/B-Noord,43
+2013,buurten,TA07,Hoge Dijk,8
+2013,buurten,TB01,Venserpolder-West,16
+2013,buurten,TB02,Venserpolder-Oost,18
+2013,buurten,TC01,D-buurt,53
+2013,buurten,TC02,F-buurt,28
+2013,buurten,TC03,Amsterdamse Poort,14
+2013,buurten,TC04,Vogeltjeswei,32
+2013,buurten,TD01,Hoptille,12
+2013,buurten,TD02,Rechte H-buurt,12
+2013,buurten,TD03,Hakfort/Huigenbos,17
+2013,buurten,TD04,Huntum,52
+2013,buurten,TE01,E-buurt,40
+2013,buurten,TE02,G-buurt-West,28
+2013,buurten,TE03,G-buurt-Noord,5
+2013,buurten,TF01,G-buurt-Oost,42
+2013,buurten,TF02,Grunder/Koningshoef,30
+2013,buurten,TF03,Kantershof,25
+2013,buurten,TG01,Bijlmermuseum-Noord,11
+2013,buurten,TG02,Bijlmermuseum-Zuid,8
+2013,buurten,TG03,De Kameleon e.o.,11
+2013,buurten,TH02,Kortvoort,11
+2013,buurten,TH03,Kelbergen,17
+2013,buurten,TH04,K-buurt-Zuidwest,24
+2013,buurten,TH05,K-buurt-Zuidoost,33
+2013,buurten,TJ01,Holendrecht-West,8
+2013,buurten,TJ02,Holendrecht-Oost,39
+2013,buurten,TJ03,Holendrecht-Zuid,11
+2013,buurten,TK01,L-buurt,36
+2013,buurten,TL01,Reigersbos 1,24
+2013,buurten,TL02,Reigersbos 2,23
+2013,buurten,TL03,Reigersbos 3,24
+2013,buurten,TL04,Reigersbos 4,30
+2013,buurten,TM01,Gein 1,15
+2013,buurten,TM02,Gein 2,18
+2013,buurten,TM03,Gein 3,46
+2013,buurten,TM04,Gein 4,26
